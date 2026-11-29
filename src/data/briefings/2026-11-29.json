@@ -1,0 +1,316 @@
+{
+  "date": "2026-11-29",
+  "title": "11月29日前沿简报",
+  "summary": "国内外 AI 与量化市场公开动态。",
+  "checkedAt": "2026-11-29",
+  "coverage": {
+    "start": "2026-11-23",
+    "end": "2026-11-29",
+    "note": "本期于11月29日整理，补齐11月26日上期之后的消息及近一周遗漏。各条保留原文日期，Kimi 3D说明页仅确认更新日，以事件日标注；未倒填未发布的27、28日期号。",
+    "gaps": [
+      "未全量覆盖 X、微信公众号与所有开源仓库。",
+      "部分 Seed 与 MiniMax 博客未取得可读正文；未核实的转述未收录。",
+      "arXiv量化最近目录本次显示至11月26日，未据此推断之后没有新研究。"
+    ]
+  },
+  "items": [
+    {
+      "id": "simon-code-driven-illustrations-20261128",
+      "channel": "ai",
+      "category": "公司与人物",
+      "title": "Simon Willison 分享用代码模型制作可编辑插图的实践",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "publisher": "Simon Willison 个人博客",
+      "publishedAt": "2026-11-28",
+      "checkedAt": "2026-11-29",
+      "facts": "Willison 公开用 Gemini 4 Neon 制作 SVG 海报的过程与对话记录，并展示通过截图反馈修正文案布局。他在文中主张，对说明图、海报、界面和游戏素材，代码生成便于后续逐项编辑；写实图像仍有专用生成模型的使用空间。"
+    },
+    {
+      "id": "google-antigravity-236-20261127",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "Google Antigravity 2.36.0 增加悬浮输入栏、语音上下文延续与技能目录发现",
+      "url": "https://antigravity.google/releases?tab=hub&version=2.36.0",
+      "publisher": "Google Antigravity 官方发布日志",
+      "publishedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
+      "facts": "新版在最大化侧栏中加入带运行状态的悬浮输入栏，并把交接前结束的语音通话内容带入本地会话。更新增加对 ~/.agents/skills 中自定义技能的发现，扩展 Auto 模式对项目外安全文件编辑的自动批准范围；官方说明版本将逐步推送。"
+    },
+    {
+      "id": "hf-ltx25-trainium3-20261127",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "Hugging Face 公布 LTX-2.5 在 AWS Trainium3 上的视频生成适配",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "publisher": "David Corvoysier、Jingya Huang、Sayak Paul / Hugging Face",
+      "publishedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
+      "facts": "团队公开用 diffusers 和 LTX-2.5 在 Trainium3 上生成带音频视频的实现与代码，结合张量并行、序列并行及主机侧优化。文章报告模型加载后，使用32个 NeuronCore 生成10秒、2048×1024视频约需22至23秒，另列首次运行及模型加载时间。"
+    },
+    {
+      "id": "ggml-amd-benchmark-dashboard-20261126",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "ggml-org 上线 llama.cpp AMD 本地推理基准面板",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "publisher": "ggml-org / Hugging Face 团队博客",
+      "publishedAt": "2026-11-26",
+      "checkedAt": "2026-11-29",
+      "facts": "面板按硬件、模型、量化格式和 llama.cpp 构建版本展示提示处理及文本生成吞吐，并提供随上下文增长的性能曲线。项目公开测试流程和原始结果，当前列出 Radeon 8060S 与 Radeon AI Pro R9700S，工作流按周运行。"
+    },
+    {
+      "id": "nvidia-nemotron35-parse-data-20261126",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "NVIDIA 为 Nemotron 3.5 Parse 开放合成训练数据与微调方案",
+      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "publisher": "Ryan Chesler、Marek Wawrzos、Steve Han / NVIDIA",
+      "publishedAt": "2026-11-26",
+      "checkedAt": "2026-11-29",
+      "facts": "NVIDIA 在已发布的文档解析模型基础上，开放合成图表、表格和多语言 OCR 三类训练数据，并提供微调方法。文章介绍先监督微调、再以可验证奖励强化学习改进结构化输出的流程，同时发布用于加速推理的 DFlash2 推测解码器。"
+    },
+    {
+      "id": "hf-training-swarms-20261126",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "Hugging Face 发布四 Agent 通信训练实验和 TRL 复现示例",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "publisher": "Ben Burtenshaw、Kashif Rasul / Hugging Face",
+      "publishedAt": "2026-11-26",
+      "checkedAt": "2026-11-29",
+      "facts": "实验让四个共享 Qwen3-0.6B 策略的 Agent 各自持有一个私有整数，通过消息协作提交排序结果，并用团队奖励训练通信行为。作者公开 TRL 示例与运行方式，报告保留检查点在32道留出题上答对26道；该任务要求交换私有信息。"
+    },
+    {
+      "id": "openai-protein-design-20261124",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "OpenAI 公布 GPT-6 系列蛋白质设计研究与实验室验证",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+      "publisher": "OpenAI",
+      "publishedAt": "2026-11-24",
+      "checkedAt": "2026-11-29",
+      "facts": "OpenAI 发表蛋白质结构与序列设计研究，介绍通用模型借助推理和代码生成设计的实验。与 Onava 的实验室合作中，基于 GPT-6.2 结构设计的蛋白质在五个目标上均出现结合信号；专用生物模型参与了序列补充及候选筛选。"
+    },
+    {
+      "id": "aleph-alpha-kolibri11-20261123",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Aleph Alpha 发布德英双语开放权重模型 Kolibri 1.1",
+      "url": "https://aleph-alpha.com/en/blog/kolibri-1-1/",
+      "publisher": "Aleph Alpha",
+      "publishedAt": "2026-11-23",
+      "checkedAt": "2026-11-29",
+      "facts": "Kolibri 1.1 在原版预训练模型上改进中期训练与后训练，引入稀疏注意力，继续支持显式推理模式和工具调用。权重以 Apache 2.0 许可发布，官方同时提供量化版本及 vLLM、transformers 支持，模型主要面向德语和英语。"
+    },
+    {
+      "id": "openai-cisco-shirudo-20261123",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "OpenAI 与 Cisco 开源 Linux 运行时防护项目 Shirudo",
+      "url": "https://openai.com/index/introducing-shirudo/",
+      "publisher": "OpenAI / Cisco",
+      "publishedAt": "2026-11-23",
+      "checkedAt": "2026-11-29",
+      "facts": "Shirudo 通过 eBPF 在运行中的 Linux 系统上加载临时防护，部署由运维人员批准，防护程序需要签名验证。官方演示中，Codex 生成的防护在不重启 Elasticsearch 的情况下阻断了 Java4Shell 利用尝试；项目代码与快速入门已公开。"
+    },
+    {
+      "id": "qwen-code-0290-20261128",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "Qwen Code 0.29.0 支持 Broker 故障切换后恢复原任务轮次",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "publisher": "QwenLM 官方 GitHub",
+      "publishedAt": "2026-11-28",
+      "checkedAt": "2026-11-29",
+      "facts": "Qwen Code 发布 0.29.0，Hosted Harness 可在 Broker 故障切换后核对工具结果、原始提示及检查点，恢复中断的原任务轮次。工作区记忆支持跨任务 worktree 保留，Web Shell 同步增加归档会话搜索、工作区筛选和会话内定时任务控制。"
+    },
+    {
+      "id": "deepseek-harness-alpha3-20261128",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "DeepSeek Harness Alpha 更新增加语音、Office 预览与即时通讯插件",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
+      "publisher": "DeepSeek 官方 GitHub",
+      "publishedAt": "2026-11-28",
+      "checkedAt": "2026-11-29",
+      "facts": "DeepSeek Harness 发布 0.2.3-alpha.3 预发布版，新增云端语音识别，以及实验性的语音朗读、Office 桌面预览和即时通讯插件。插件管理页可添加、测试自定义 MCP 服务器，轨迹视图可查看当时生效的提示词和工具变化；该版还修复了远程 MCP 流式 HTTP 会话失效后工具持续不可用的问题。"
+    },
+    {
+      "id": "kimi-3d-make-20261127",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Kimi 官方说明 3D Make 已上线，支持对话生成与修改 3D 作品",
+      "url": "https://www.kimi.com/academy/3d-tutorial-no-cta",
+      "publisher": "Kimi 官方学院",
+      "publishedAt": null,
+      "checkedAt": "2026-11-29",
+      "facts": "Kimi 在 11 月 27 日更新的官方说明中确认，基于 Kimi K3.1 Pro 的 3D Make 已上线，可从文字、草图或参考图生成交互网页、游戏及 3D 模型。产品提供预览、对话修改和文件导出；其中打印功能输出供后续处理的模型文件，不直接连接或控制打印机。",
+      "eventAt": "2026-11-27"
+    },
+    {
+      "id": "kimi-code-mcp-canary-20261127",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "Kimi Code CLI Canary 调整 MCP 延迟加载与会话连接管理",
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/@moonshot-ai%2Fkimi-code@2.9.0-canary.20261127101819-da8bdbb",
+      "publisher": "MoonshotAI 官方 GitHub",
+      "publishedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
+      "facts": "Kimi Code CLI 的 2.9.0 Canary 预发布构建将 MCP 工具默认设为延迟加载，并将启动等待上限设为 2 秒。更新增加按会话管理 MCP 来源及连接前仲裁，修复进程退出或桌面更新重启前未释放远程控制锁的问题，并在恢复会话后显示较早轮次的结束状态。"
+    },
+    {
+      "id": "tencent-dfly2-open-release-20261126",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "腾讯完整开源 DFly2 权重、训练代码与技术报告",
+      "url": "https://github.com/Tencent/AngelSpec",
+      "publisher": "腾讯混元 AI Infra / 官方 GitHub",
+      "publishedAt": "2026-11-26",
+      "checkedAt": "2026-11-29",
+      "facts": "腾讯 AngelSpec 仓库宣布完整开放 DFly2 的权重、训练代码和技术报告，并发布适配 Hy4 flash、DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 的 MoE 草稿模型。DFly2 在推测解码中共享目标模型的稀疏 KV 缓存及 top-k 索引选择，草稿侧无需单独维护一份 KV 缓存。"
+    },
+    {
+      "id": "qwencloud-decision-model-20261125",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "QwenCloud 上线 decision-model，提供分类、判断与评分接口",
+      "url": "https://docs.qwencloud.com/models/decision-model-stable",
+      "publisher": "QwenCloud 官方文档",
+      "publishedAt": "2026-11-25",
+      "checkedAt": "2026-11-29",
+      "facts": "QwenCloud 在 11 月 25 日模型更新记录中上线 decision-model，可基于文本、图像及业务上下文进行分类、是非判断和评分，返回概率分布与置信度。服务在新加坡和北京区域提供，官方列出的使用场景包括工单路由、内容审核、Agent 路由与结果验证。"
+    },
+    {
+      "id": "molt-loop-transformer-20261125",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "字节 Seed 等团队提出 MoLT，在循环 Transformer 间复用 KV 记忆",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "publisher": "华中科技大学、ByteDance Seed、多伦多大学 / arXiv",
+      "publishedAt": "2026-11-25",
+      "checkedAt": "2026-11-29",
+      "facts": "MoLT 预印本研究共享层的循环 Transformer 如何传递计算结果，以跨深度、跨循环读取 KV 记忆替代单一的残差传递方式，并给出 MoLT-R、MoLT-KV 和 U-MoLT 变体。作者在 4000 亿 token 预训练设置下报告，700M U-MoLT 相对 OLMo3 达到 1.7 倍以验证交叉熵衡量的 token 效率；论文同时公开代码链接。"
+    },
+    {
+      "id": "splice-all-fail-agent-rl-20261125",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "上海交大、上海创智与京东提出 SPLICE，利用局部方案训练全失败轨迹组",
+      "url": "https://arxiv.org/abs/2611.34777",
+      "publisher": "上海交通大学、上海创智学院、京东 / arXiv",
+      "publishedAt": "2026-11-25",
+      "checkedAt": "2026-11-29",
+      "facts": "SPLICE 预印本针对长任务强化学习中一组轨迹全部零奖励的问题，在失败轨迹中选择分支点，由提议模型生成有限长度的替代片段，再用当前策略续跑估计片段价值。作者在 SWE-bench Verified 和 BrowseComp-Plus、两类策略模型的四组设置中报告，相对 GRPO 提升 2.8 至 9.8 个百分点。"
+    },
+    {
+      "id": "onequery-multilingual-search-20261125",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "阿里等团队公布 OneQuery，将多语言搜索理解合并为结构化生成",
+      "url": "https://arxiv.org/abs/2611.33653",
+      "publisher": "阿里巴巴、厦门大学、哈尔滨工业大学（深圳） / arXiv",
+      "publishedAt": "2026-11-25",
+      "checkedAt": "2026-11-29",
+      "facts": "OneQuery 论文将语种识别、拼写纠错、翻译和查询标注统一为受 schema 约束的生成任务，并采用分阶段监督微调、数据合成与多任务强化学习。论文介绍 AliExpress 的部署方式：14B 模型离线处理并缓存高频查询，蒸馏后的 0.3B 模型在线处理长尾查询；作者报告多国 A/B 实验中的列表到支付转化率提升 0.5%。"
+    },
+    {
+      "id": "tencent-omnievie-paper-20261124",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "腾讯发布 OmniEVIE 论文，以压缩多向量索引统一多模态检索",
+      "url": "https://arxiv.org/abs/2611.32203",
+      "publisher": "腾讯 IMA 产品中心、腾讯优图实验室 / arXiv",
+      "publishedAt": "2026-11-24",
+      "checkedAt": "2026-11-29",
+      "facts": "OmniEVIE 预印本介绍一个约 45 亿参数的多向量检索模型，统一处理文本、图像、视觉文档、视频和工具信息。其三阶段检索器共用压缩索引，每条记录最多存储 128 个 64 维 int8 向量，并可把命中定位到页面区域或视频片段；官方模型卡提供 Apache 2.0 许可的权重与代码入口。"
+    },
+    {
+      "id": "nbs-industrial-profits-20261127",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "国家统计局公布前十月工业企业利润：同比增长 16.0%",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261127_1965949.html",
+      "publisher": "国家统计局",
+      "publishedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
+      "facts": "国家统计局公布，2026 年 1—10 月全国规模以上工业企业利润总额为 67373.6 亿元，按可比口径同比增长 16.0%；10 月单月利润同比增长 20.1%。前十月制造业利润增长 17.5%，电力、热力、燃气及水生产和供应业利润下降 14.8%。"
+    },
+    {
+      "id": "csrc-misleading-information-20261127",
+      "channel": "quant",
+      "category": "政策与监管",
+      "title": "证监会公布两起编造传播证券市场误导性信息处罚",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7673660/content.shtml",
+      "publisher": "中国证监会",
+      "publishedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
+      "facts": "证监会公告称，安某、乔某分别在网络平台发布涉及中公教育、共进股份的误导性信息，相关信息传播导致两家上市公司股价异常波动。证监会已依法作出行政处罚，决定没收违法所得并处罚款；本次公告未披露具体罚没金额。"
+    },
+    {
+      "id": "japan-tokyo-cpi-20261127",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "日本公布东京 11 月 CPI 初值：剔除生鲜食品同比上涨 2.9%",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040525998",
+      "publisher": "日本总务省统计局",
+      "publishedAt": "2026-11-27",
+      "checkedAt": "2026-11-29",
+      "facts": "日本总务省统计局公布，东京区部 11 月中旬 CPI 初值同比上涨 2.8%，剔除生鲜食品后上涨 2.9%，剔除生鲜食品及能源后上涨 2.5%。报告采用 2025 年为基期，覆盖东京区部，属于先于全国数据发布的地区初值。"
+    },
+    {
+      "id": "ecb-monetary-october-20261126",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "ECB 发布 10 月货币数据：M3 增速 3.6%，企业贷款增速 4.5%",
+      "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2610~4bad1d63b5.en.html",
+      "publisher": "欧洲中央银行",
+      "publishedAt": "2026-11-26",
+      "checkedAt": "2026-11-29",
+      "facts": "欧洲央行公布，欧元区 10 月广义货币 M3 同比增长 3.6%，与修订后的 9 月增速持平；M1 增速从 2.7% 降至 2.4%。经贷款转让及名义现金池调整后，居民贷款同比增长 3.1%，非金融企业贷款增速从修订后的 4.3% 升至 4.5%。"
+    },
+    {
+      "id": "ecb-october-accounts-20261126",
+      "channel": "quant",
+      "category": "政策与监管",
+      "title": "ECB 公布 10 月会议纪要，记录能源价格与 AI 投资融资讨论",
+      "url": "https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
+      "publisher": "欧洲中央银行",
+      "publishedAt": "2026-11-26",
+      "checkedAt": "2026-11-29",
+      "facts": "欧洲央行于 11 月 26 日公布 10 月 28—29 日货币政策会议纪要。纪要记录，施纳贝尔在金融市场报告中讨论了能源价格上涨带来的通胀压力，以及市场对越来越依赖债务融资的 AI 投资周期的关注；这些内容对应 10 月会议时的讨论。"
+    },
+    {
+      "id": "hp-fy26-results-20261124",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "HP 披露 2026 财年业绩：全年营收 605 亿美元",
+      "url": "https://s203.q4cdn.com/918857832/files/content_files/Q4_26-HP-Inc-Earnings-Press-Release.pdf",
+      "publisher": "HP Inc.",
+      "publishedAt": "2026-11-24",
+      "checkedAt": "2026-11-29",
+      "facts": "HP 公布 2026 财年营收为 605 亿美元，同比增长 9.5%；第四财季营收为 160 亿美元，同比增长 9.3%。全年 GAAP 摊薄每股收益为 2.62 美元，同比下降 1.1%，其中包含关税退款影响；公司同时宣布将季度股息提高至每股 0.31 美元。"
+    },
+    {
+      "id": "news-embedding-information-20261124",
+      "channel": "quant",
+      "category": "量化研究",
+      "title": "新预印本拆解新闻嵌入的收益预测信息与预训练记忆影响",
+      "url": "https://arxiv.org/abs/2611.33458",
+      "publisher": "Chun He / arXiv",
+      "publishedAt": "2026-11-24",
+      "checkedAt": "2026-11-29",
+      "facts": "预印本《The Information Content of News Embeddings》将新闻嵌入拆成事件类别、公司身份和特有信息，并区分历史水平与当前偏离。作者报告，短期预测中事件类别解释了大部分预测力，并通过模型预训练截止时间和校准实验检查预训练记忆可能造成的前视偏差。"
+    },
+    {
+      "id": "ppo-delta-vega-hedging-20261124",
+      "channel": "quant",
+      "category": "量化研究",
+      "title": "新预印本用 PPO 研究含交易成本的 Delta–Vega 对冲",
+      "url": "https://arxiv.org/abs/2611.32790",
+      "publisher": "Michele Colombi、Marco Di Francesco、Pietro Rossi / arXiv",
+      "publishedAt": "2026-11-24",
+      "checkedAt": "2026-11-29",
+      "facts": "一项新预印本使用 PPO 同时交易标的资产与较长期限期权，研究离散交易和交易成本下的价格、波动率风险对冲。作者在随机波动率模型的合成数据中训练，并将状态限制为市场可观测量，再使用历史标普 500 指数期权数据，与传统 Delta 及 Delta–Vega 对冲进行比较。"
+    }
+  ]
+}
