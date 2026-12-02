@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-02",
+  "title": "12月2日前沿简报",
+  "summary": "Amazon Ergo 与 DR Tulu 2 发布，AWS、NVIDIA 更新 Agent 与推理基础设施；中国和美国 PMI、美国职位空缺数据及12月生效的基金与证券规则同步更新。",
+  "checkedAt": "2026-12-02",
+  "coverage": {
+    "start": "2026-11-25",
+    "end": "2026-12-02",
+    "note": "本期于12月2日北京时间整理，优先收录过去24小时发布，补齐11月29日上期之后及近一周信息。研究论文按首次提交日标注；12月1日生效的两项规则同时保留较早的文件发布日期，不把生效当成新发文。未倒填11月30日和12月1日期号。",
+    "gaps": [
+      "未全量覆盖 X、微信公众号、付费媒体及所有开源仓库。",
+      "StepFun 的 X 原帖抓取返回403，未直接引用；相关模型可用性按 Vercel 官方发布日志报道。",
+      "本期宏观数据来自统计机构和央行公开资料，未包含实时行情或完整市场收盘综述。"
+    ]
+  },
+  "items": [
+    {
+      "id": "amazon-ergo-20261201",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Amazon 发布开放权重模型 Ergo，面向软件工程与长任务 Agent",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "publisher": "Amazon Frontier Model Research",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
+      "facts": "Amazon 发布推理模型 Ergo，并开放模型权重，支持用户在自有基础设施运行或用自己的数据定制。模型已在 Amazon Bedrock 正式可用，官方同时公开软件工程、工具操作及企业任务评测结果。"
+    },
+    {
+      "id": "dr-tulu2-20261201",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "Ai2 发布 DR Tulu 2 与模拟检索环境生成框架 DR-Anything",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "publisher": "Ai2 / Kyle Wiggers",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
+      "facts": "DR Tulu 2 基于 Qwen3.5-4B，通过强化学习训练深度研究能力；DR-Anything 从文档集合与种子问题构造本地搜索环境、训练问题和评分标准。团队开放权重、数据与代码，训练支持128K上下文和每次任务最多150次工具调用，并比较模拟环境训练与真实网络训练的迁移效果。"
+    },
+    {
+      "id": "nvidia-open-models-20261201",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "NVIDIA 公布 Nemotron 4 及机器人、生命科学模型路线",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "publisher": "NVIDIA",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
+      "facts": "NVIDIA 宣布 Nemotron 4 系列，并介绍 Nemotron 3.5 Decision、GR00T 2、CodonFM 和 Alpamayo 2 Edge 等决策、机器人、生物与驾驶模型。Nemotron 4 Super 首款版本计划于2027年初推出；此次公告还介绍了用于模型风险评测的 ModelRiskBench。"
+    },
+    {
+      "id": "aws-agent-governance-20261201",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "AWS 预览 Greenlight，为 Agent 动作加入外部规则检查",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "publisher": "AWS / Matt Wood",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
+      "facts": "Greenlight 将客户政策转为确定性规则，用自动推理识别规则冲突，经客户批准后在 Agent 外部检查其动作。AWS 同时介绍 Agent 独立身份管理、发布前数据集评测，以及处于限量预览的 Bedrock Gateway 模型接入与预算管理。"
+    },
+    {
+      "id": "nvidia-agent-tools-20261201",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "NVIDIA 扩展 OpenShell 生态与 CUDA-X Agent 技能",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+      "publisher": "NVIDIA",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
+      "facts": "NVIDIA 公布面向 CUDA-X 的已验证技能，并介绍用于 Agent 工作负载的 Vera RTX PRO Server。Anthropic、CrowdStrike、ServiceNow、Palantir 等伙伴参与 OpenShell 运行时生态，公告涉及 Agent 的执行隔离、企业访问控制与安全检查。"
+    },
+    {
+      "id": "cerebras-nvidia-inference-20261201",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "Cerebras 与 NVIDIA 合作，将预填充和解码分配给不同硬件",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "publisher": "Cerebras、NVIDIA",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
+      "facts": "两家公司宣布多年合作，初始方案由 NVIDIA GB300 NVL72 执行预填充、Cerebras CS-3 执行解码，并通过 NVIDIA Dynamo 编排。双方还公布2027年将 Vera Rubin 与后续 Cerebras 系统结合的路线，服务和硬件按公告分阶段部署。"
+    },
+    {
+      "id": "aws-vera-rubin-20261201",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "AWS 上线基于 NVIDIA Vera Rubin 的 EC2 P7 算力",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "publisher": "NVIDIA / Ian Buck",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
+      "facts": "NVIDIA 与 AWS 宣布 Vera Rubin 平台在 Amazon EC2 上进入正式可用阶段，覆盖 P7 UltraServers 与相关实例。平台面向大模型训练、推理以及 Agent 和物理 AI 工作负载，结合 AWS 网络与 NVIDIA 软件栈提供服务。"
+    },
+    {
+      "id": "nvidia-spacex-space-compute-20261201",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "NVIDIA 与 SpaceX 宣布太空计算平台合作",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "publisher": "NVIDIA、SpaceX",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
+      "facts": "双方公布 Vera Rubin NVL72 Space Computing 平台及轨道数据中心合作计划。公告介绍面向太空部署的计算与系统设计，以及 Kyber Galaxy 路线，属于后续建设计划。"
+    },
+    {
+      "id": "step5-vercel-20261130",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "阶跃星辰 Step 5 接入 Vercel AI Gateway",
+      "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "publisher": "Vercel / Jerilyn Zheng、Zachary Chen",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-02",
+      "facts": "Vercel 宣布可通过 AI Gateway 调用 StepFun 的 Step 5，模型面向代码编写、调试、研究与长报告等工具任务。相较 Preview，公告列出新增视频输入；模型支持文本、图像和视频输入及100万 Token 上下文。"
+    },
+    {
+      "id": "seed-audio15-20261130",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "字节跳动发布 Seed Audio 1.5，支持多轨音频与视频参考",
+      "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+      "publisher": "ByteDance Seed",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-02",
+      "facts": "Seed Audio 1.5 支持结合文本、音频和视频参考生成声音，并分离语音、音效与环境声轨道。官方介绍单次请求可输入最多6段参考音频，生成时长最长6分钟，支持时间戳控制及30多种语言配音。"
+    },
+    {
+      "id": "olmicro-20261130",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "Ai2 开放五款 Olmicro 小型混合架构模型",
+      "url": "https://allenai.org/blog/olmicro",
+      "publisher": "Ai2",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-02",
+      "facts": "Olmicro 包含2.75亿至27亿参数的五款基础模型，开放模型、训练代码、检查点与实验记录。模型以四层 Gated DeltaNet 配合一层全注意力，减少长上下文所需的 KV Cache，并公开监督微调和强化学习实验。"
+    },
+    {
+      "id": "granite-docling-v2-20261130",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "IBM 发布 Granite Docling V2 文档转换模型",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "publisher": "IBM / Ahmed Nassar、Peter Staar、Madison Lee",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-02",
+      "facts": "Granite Docling V2 提供500M与2B两个版本，将整页文档转换为保留表格、公式、布局与阅读顺序的 DocLang 结构。模型采用 Apache 2.0 许可证，可配合 Docling 导出 Markdown、HTML 或 JSON，并支持 Transformers、vLLM 和 MLX-VLM。"
+    },
+    {
+      "id": "nvidia-autofa-20261130",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "NVIDIA 开源 AutoFA，用轨迹与评分日志分析模型失败",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "publisher": "NVIDIA / Andrea Santilli 等",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-02",
+      "facts": "AutoFA 将已有错误分类与自动发现失败模式结合：评审器引用轨迹和评分输出，另一次复核可确认、修改或撤回分类。工具还用编码 Agent 构造可复用检测器，按覆盖率、精确率及与失败定义的一致性评估，并跟踪不同模型版本的错误模式。"
+    },
+    {
+      "id": "vercel-screen-relay-20261130",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "Vercel 开放沙箱桌面串流，支持人与 Agent 切换控制",
+      "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+      "publisher": "Vercel / Elisabeth Rülke",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-02",
+      "facts": "Vercel Labs 的开源 screen-relay 可将 Sandbox 内的浏览器、终端或桌面应用实时串流到用户浏览器。用户可直接操作，或释放输入控制权后观看 Agent 通过 CLI 操作同一桌面；同一时刻仅一个观看者或 Agent 控制输入。"
+    },
+    {
+      "id": "vercel-sandbox-webhooks-20261130",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "Vercel Sandbox 增加会话启动、到期与停止事件通知",
+      "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+      "publisher": "Vercel / Will Hopkins、Elisabeth Rülke",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-02",
+      "facts": "Sandbox 新增会话就绪、即将到期和停止的 webhook，停止事件包含原因、持续时间、活跃 CPU 时间与网络传输量。应用或 Agent 可据此续租、更新状态和清理资源；官方说明事件可能重复投递，处理端需按会话及到期时间去重。"
+    },
+    {
+      "id": "hf-open-source-fall-20261130",
+      "channel": "ai",
+      "category": "公司与人物",
+      "title": "Hugging Face 发布2026年秋季开源生态报告",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "publisher": "Hugging Face / Ian Reynolds 等",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-02",
+      "facts": "报告梳理模型、数据、许可证、Agent、机器人与科研应用的变化，并公开平台活动统计口径。在其可分类的新建 Spaces 样本中，2026年1至9月 Agent、工具与 MCP 应用占约20%，2024年为3%；报告还统计了带 Agent 客户端标识的仓库创建活动。"
+    },
+    {
+      "id": "ism-manufacturing-20261201",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "美国11月 ISM 制造业 PMI 为55.4",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-12/ism-pmi-reports-roundup-november-2026-manufacturing/",
+      "publisher": "Institute for Supply Management / Dan Zeiger",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
+      "facts": "ISM 发布美国2026年11月制造业调查，制造业 PMI 为55.4，连续第11个月处于扩张区间。数据反映11月调查情况，报告于12月1日发布。"
+    },
+    {
+      "id": "bls-jolts-october-20261201",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "美国10月 JOLTS：职位空缺约770万，招聘约540万",
+      "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
+      "publisher": "美国劳工统计局 BLS",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
+      "facts": "BLS 公布10月非农职位空缺约770万、空缺率4.6%，招聘约540万、离职约520万，并将这些变动描述为基本持平。报告同时修订9月估计值；职位空缺按月末最后一个工作日计量，招聘与离职则统计整月流量。"
+    },
+    {
+      "id": "china-pmi-november-20261130",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "中国11月制造业 PMI 为49.4%，非制造业商务活动指数49.7%",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+      "publisher": "国家统计局、中国物流与采购联合会",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-02",
+      "facts": "11月制造业 PMI 为49.4%，较10月上升0.1个百分点；非制造业商务活动指数为49.7%，与上月持平。综合 PMI 产出指数为50.0%，上升0.3个百分点，制造业生产指数为50.5%。"
+    },
+    {
+      "id": "boj-ueda-nagoya-20261130",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "植田和男表示日本央行将依经济与物价情况调整利率",
+      "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf",
+      "publisher": "日本银行 / 植田和男",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-02",
+      "facts": "植田和男在名古屋演讲中表示，当前政策利率约1.25%，日本整体金融条件仍宽松。对于后续政策，他表示将依经济、物价及金融状况继续调整宽松程度，并在包括下次会议在内的每次会议上判断调整时机与节奏。"
+    },
+    {
+      "id": "csrc-transfer-rule-effective-20261201",
+      "channel": "quant",
+      "category": "政策与监管",
+      "title": "《违规转让证券案件行政处罚实施规则》12月1日起施行",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7665425/content.shtml",
+      "publisher": "中国证监会",
+      "publishedAt": "2026-10-19",
+      "checkedAt": "2026-12-02",
+      "facts": "中国证监会10月发布的规则于12月1日施行，共十八条，细化限制转让期、卖出时间、数量、披露及收购中违规转让股票等情形。规则按行为类别设置处罚裁量指标，并规定量罚调整、并罚及市场禁入等事项。",
+      "eventAt": "2026-12-01"
+    },
+    {
+      "id": "amac-style-rule-effective-20261201",
+      "channel": "quant",
+      "category": "政策与监管",
+      "title": "公募主题基金投资风格管理指引12月1日起实施",
+      "url": "https://fg.amac.org.cn/governmentrules_3854/zcgz_zlgz/zlgz_gmjj_tzjy/202606/t20260615_27830.html",
+      "publisher": "中国证券投资基金业协会",
+      "publishedAt": "2026-06-12",
+      "checkedAt": "2026-12-02",
+      "facts": "6月发布的指引于12月1日施行，要求适用的主题基金明确投资方向、可识别或可量化的入库标准，并按规定维护主题投资风格库。对不符合第六条要求的存量基金，原则上给予实施后12个月修改合同、招募说明书等文件的整改期；指数基金和公募 REITs 不在该指引定义范围内。",
+      "eventAt": "2026-12-01"
+    },
+    {
+      "id": "sentiment-leakage-walk-forward-20261130",
+      "channel": "quant",
+      "category": "量化研究",
+      "title": "新论文检验新闻情绪对收益预测的样本外增量",
+      "url": "https://arxiv.org/abs/2611.40394",
+      "publisher": "Sohom Mandal / arXiv 预印本",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-02",
+      "facts": "研究以 NVDA、JPM 的4,843条新闻标题和日价格构造情绪信号，将特征处理与参数选择限制在训练窗口内，并进行扩展窗口评估。作者报告，在2019至2020年的476个样本外交易日合并样本上，加入情绪后的均方误差变化幅度不足0.6%，未显著优于零收益预测。"
+    },
+    {
+      "id": "finance-agent-observability-20261130",
+      "channel": "quant",
+      "category": "量化研究",
+      "title": "金融 Agent 可观测性综述提出 FinAO 分类体系",
+      "url": "https://arxiv.org/abs/2611.40358",
+      "publisher": "Yuhan Ren、Yunbai Zhang、Nan Jiang、Heze Ma / arXiv 预印本",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-02",
+      "facts": "综述按观察对象、风险类型、介入时机、责任主体与证据保存方式梳理 LLM 交易 Agent 研究。作者讨论从记录重建单次决策、追踪污染输入影响及跨 Agent 审计的缺口，并提出只能读取、不能改写原始记录的审计子 Agent 方案。"
+    },
+    {
+      "id": "anchored-market-regimes-20261130",
+      "channel": "quant",
+      "category": "量化研究",
+      "title": "研究用历史锚点稳定市场状态识别与资产配置",
+      "url": "https://arxiv.org/abs/2611.41189",
+      "publisher": "Antoine Allain、Florian Kogelbauer / arXiv 预印本",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-02",
+      "facts": "论文用14个历史月份和经济模板约束危机、通胀、扩张与脆弱状态的识别，减少模型重估后状态含义发生变化的问题。作者使用1971至2026年的12个月度宏观金融指标，在混合模型和隐马尔可夫模型中比较锚定方法、匈牙利匹配与受约束 EM，并报告历史配置实验。"
+    }
+  ]
+}

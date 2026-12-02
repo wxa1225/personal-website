@@ -4,11 +4,11 @@ interface Props { item: RadarItem; date: string }
 const { item } = Astro.props
 ---
 <article class='news-item' id={item.id} data-news-item data-category={item.category} data-news-search={`${item.title} ${item.facts} ${item.publisher} ${item.category}`.toLowerCase()}>
-  <div class='news-topic'>{item.category}{!item.publishedAt && item.eventAt && <span class='event-date'>事件日期</span>}</div>
+  <div class='news-topic'>{item.category}{item.eventAt && <span class='event-date'>事件日期</span>}</div>
   <div class='news-copy'>
     <h3><a href={item.url} target='_blank' rel='noopener noreferrer'>{item.title}</a></h3>
     <p>{item.facts}</p>
-    <a class='news-source' href={item.url} target='_blank' rel='noopener noreferrer'>{item.publisher} · 原文 <span class='sr-only'>（新窗口）</span></a>
+    <a class='news-source' href={item.url} target='_blank' rel='noopener noreferrer'>{item.publisher} · 原文{item.eventAt && item.publishedAt && `发布于 ${item.publishedAt}`} <span class='sr-only'>（新窗口）</span></a>
   </div>
 </article>
 <style>

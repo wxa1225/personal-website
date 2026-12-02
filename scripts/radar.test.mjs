@@ -130,3 +130,14 @@ test('feed separates actual recent events, older material and undated discoverie
   assert.deepEqual(items.filter(x => recentPublication(x,'2026-11-26')).map(x=>x.id), ['event','today'])
   assert.deepEqual(groupByPublication(items.slice(0,4)).map(g=>g.date), ['2026-11-26','2026-11-25','2015-02-27','日期未注明'])
 })
+
+test('a rule taking effect today stays in recent news without changing its original publication date', () => {
+  const rule = {id:'effective-rule', publishedAt:'2026-06-12', eventAt:'2026-12-01'}
+  const background = {id:'background', publishedAt:'2026-06-12'}
+  const upcoming = {id:'future-rule', publishedAt:'2026-12-01', eventAt:'2027-01-01'}
+  assert.equal(recentPublication(rule, '2026-12-02'), true)
+  assert.equal(recentPublication(background, '2026-12-02'), false)
+  assert.equal(recentPublication(upcoming, '2026-12-02'), false)
+  assert.deepEqual(groupByPublication([background, rule]).map(g=>g.date), ['2026-12-01','2026-06-12'])
+  assert.equal(rule.publishedAt, '2026-06-12')
+})

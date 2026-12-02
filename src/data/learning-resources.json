@@ -1293,5 +1293,47 @@
     "why": "真实工具环境使强化学习从生成请求变成有状态执行系统：创建洪峰、调用方取消和评分环境漂移都会污染效率或结果。论文把沙箱创建节流、跨调用状态与清理责任具体化，连接队列背压、资源所有权及评测条件一致性。",
     "readFocus": "读第四节创建调度、预热复用、调用方放弃后的清理与评分条件，再看故障附录；追踪超时后谁仍负责回收资源，并区分训练吞吐与单次创建延迟。",
     "track": "frontier"
+  },
+  {
+    "id": "ai2-dr-tulu2-simulation-2026",
+    "title": "DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "publisher": "Ai2 / Kyle Wiggers",
+    "kind": "blog",
+    "publishedAt": "2026-12-01",
+    "checkedAt": "2026-12-02",
+    "conceptIds": ["L2", "C2", "I2", "E3"],
+    "level": "拓展",
+    "why": "将检索环境设计与 Agent 强化学习连起来：训练瓶颈可能来自搜索服务、文档分布和工具反馈。模拟环境的迁移结果是本研究的实验发现，需结合任务和对照理解。",
+    "readFocus": "先看 DR-Anything 的问题、文档集合、BM25 三个组件，再对照相同问题上的模拟与真实网络训练。区分环境构建成本、训练搜索成本与部署效果，检查干扰文档和检索器强弱的消融。",
+    "track": "frontier"
+  },
+  {
+    "id": "nvidia-autofa-failure-analysis-2026",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "publisher": "NVIDIA / Andrea Santilli 等",
+    "kind": "blog",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-02",
+    "conceptIds": ["E1", "E2", "E3", "L1"],
+    "level": "深入",
+    "why": "把总分下降拆为模型、运行框架与题目评分器的问题，并展示如何让错误分类接受证据和复核约束。自动提出的失败机制仍是待验证解释，不能直接等同于因果结论。",
+    "readFocus": "沿两个案例阅读从轨迹到失败定义的过程，再比较固定分类与自动发现。追踪证据不足时的弃权、二次复核和检测器精确率，思考修订训练数据前还需要哪些对照。",
+    "track": "frontier"
+  },
+  {
+    "id": "news-sentiment-walk-forward-2026",
+    "title": "Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels",
+    "url": "https://arxiv.org/abs/2611.40394",
+    "publisher": "Sohom Mandal / arXiv",
+    "kind": "preprint",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-02",
+    "conceptIds": ["Q1", "Q2", "Q4"],
+    "level": "拓展",
+    "why": "以负面和不显著结果展示信号验证：准确率、收益和预测误差回答不同问题。两只股票及特定历史窗口的结果不能推广为所有新闻情绪策略都无效。",
+    "readFocus": "检查新闻发布滞后、窗口内拟合、零收益基线与样本外比较，再对照原始准确率和类别平衡指标。沿公开代码核对时间切分与数据处理顺序，区分局部危机阶段收益和可重复的总体增量。",
+    "track": "frontier"
   }
 ]
