@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-03",
+  "title": "12月3日前沿简报",
+  "summary": "Gemini 4 Live、QBot 与 MolmoWeb 2 更新实时交互和持续任务能力，字节发布沉浸视频模型；欧洲启动 EFAI，AMD、HPE 扩展算力合作，ADP、央行与金融监管更新同步发布。",
+  "checkedAt": "2026-12-03",
+  "coverage": {
+    "start": "2026-11-26",
+    "end": "2026-12-03",
+    "note": "本期于北京时间12月3日上午整理，优先检查上期12月2日核验之后及最近24小时公开信息，回看近一周补漏，合并同一事件。论文按首次提交日标注；GitHub规则保留11月2日公告日期及12月2日执行日期。Qwen官方X原帖于本轮通过浏览器读到正文和11月30日时间，未核查完整回复。",
+    "gaps": [
+      "未全量覆盖X、微信公众号、付费媒体和全部开源仓库；无法核对的传闻未收录。",
+      "未包含实时行情或完整市场收盘综述；宏观数据、公司公告和交易规则按各自发布口径记录。",
+      "部分官方网页抓取受限，重要来源已用浏览器或获授权的公开网页请求补核；12月2日转载的旧监管案例未作为新增事件收录。"
+    ]
+  },
+  "items": [
+    {
+      "id": "gemini4-live-20261202",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Google 发布 Gemini 4 Live 与 Live Translate 实时语音模型",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "publisher": "Google DeepMind / Bo Li、Evan Crew",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "两款模型开始在 Google AI Studio 和 Gemini Live API 推出，分别面向实时对话与70多种语言的语音翻译。Gemini 4 Live 增加可调思考等级、自定义声音复现和主动视频能力，开发者可选择超过2,000种预设声音。"
+    },
+    {
+      "id": "seedance-space-20261202",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "字节跳动发布 Seedance Space，PICO Story 支持沉浸视频生成",
+      "url": "https://api3.cls.cn/share/article/2550791",
+      "publisher": "科创板日报 / 王耐；字节跳动 Seed、PICO",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "据记者在 PICO Space Pro 发布会的现场报道，Seed 团队公布基于 Seedance 2.5 的 Seedance Space，配合 PICO 头显呈现沉浸视频。PICO 同时推出基于该模型的 PICO Story，可用文字描述生成沉浸视频内容。"
+    },
+    {
+      "id": "qoder-qbot-20261202",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "Qoder 发布 QBot，支持云端持续执行与多 Bot 任务交接",
+      "url": "https://forum.qoder.com/t/introducing-qbot-your-24-7-ai-team/14445",
+      "publisher": "Qoder",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "QBot 可以拆分任务、在同一会话中补充所需信息，并让不同 Bot 交接工作。云端任务可在用户电脑关闭后继续运行；需要本地工作区的任务则委派给已获授权且在线的设备，并支持按用户指定时间持续检查和回报。"
+    },
+    {
+      "id": "chatgpt-dots-expansion-20261202",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "ChatGPT Dots 扩展至 Plus，并增加 Activity 与 1Password 支持",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "官方发布日志宣布，支持地区的18岁及以上 Plus 用户可使用 Dots，Pro 覆盖新增欧洲经济区、英国和瑞士。Activity 视图展示持续任务与后台关注事项；ChatGPT Work 和 Dots 新增连接 1Password 的登录方式，使用保存的登录信息仍需用户批准。"
+    },
+    {
+      "id": "molmoweb2-20261202",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "Ai2 开放 MolmoWeb 2 的权重、网页轨迹与强化学习训练代码",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "publisher": "Ai2 / Kyle Wiggers",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "MolmoWeb 2 基于 Qwen3.5，提供4B至27B的三种规模，公开模型、训练数据、数据生成流程和评测工具。模型经过两阶段监督训练及真实网站上的异步强化学习；团队报告27B版本在使用 GPT-6 Luna 评审器的 Online-Mind2Web 测试中任务成功率为75.3%。"
+    },
+    {
+      "id": "eva-multilingual-20261202",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "ServiceNow 将 EVA-Bench 扩展到九种语言",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "publisher": "ServiceNow AI / Tara Bogavelli 等",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "EVA-Multilingual 将213个企业语音场景覆盖到英语及另外八种语言，保留业务任务与规则，并调整姓名、号码及语言相关评审标准。团队对六种语音 Agent 系统进行了测试，发现英语排名不一定延续到其他语言；这些实验采用合成语音模拟来电者，英文每场景三次试验、其他语言一次。"
+    },
+    {
+      "id": "aws-data-duckdb-context-20261202",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "AWS 预览 DuckDB 版 Athena，并正式提供 AWS Context",
+      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "publisher": "AWS / Matt Wood",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "Amazon Athena powered by DuckDB 与跨服务器执行查询的 DuckDB Scales 进入预览，AWS 计划在2027年开放后者源码。Aurora PostgreSQL 向 S3 Tables 复制 Iceberg 数据的集成也进入预览；正式可用的 AWS Context 将业务术语、规则和数据关系组织为可追溯的图，并继承 IAM 访问权限。"
+    },
+    {
+      "id": "aws-ops-agent-20261202",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "AWS DevOps Agent 升级为 Ops Agent，扩展发布前检查与故障协作",
+      "url": "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
+      "publisher": "AWS / Adeline Chan、Bill Fine 等",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "AWS Ops Agent 增加正式可用的代码变更风险分析和 AI 工作负载运维技能，网络与 FinOps 专项能力处于预览。新的 Agent Space Constellations 协调跨团队排障，处置计划逐步请求批准并核验执行结果；用户还可编辑记忆，查看关联知识图谱及记忆更新版本。"
+    },
+    {
+      "id": "amd-hpe-infrastructure-20261202",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "AMD 与 HPE 扩大 Helios 机架和第六代 EPYC 服务器合作",
+      "url": "https://newsroom.amd.com/news/amd-hpe-accelerate-ai-deployment-enterprise-modernization/",
+      "publisher": "AMD、HPE",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "双方扩展 AMD Helios AI Rack by HPE 的软件、存储与网络能力，并增加四款搭载第六代 AMD EPYC 的 HPE ProLiant Gen13 服务器。合作还包括面向 Agent 工作负载的 AMD Helion Agentic AI Rack by HPE，以及高密度液冷部署的验证参考设计。"
+    },
+    {
+      "id": "amd-jeff-wittich-20261202",
+      "channel": "ai",
+      "category": "公司与人物",
+      "title": "AMD 任命 Jeff Wittich 负责数据中心 GPU 业务",
+      "url": "https://newsroom.amd.com/news/amd-appoints-jeff-wittich-lead-data-center-gpu-business/",
+      "publisher": "AMD",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "Jeff Wittich 加入 AMD，担任高级副总裁兼数据中心 GPU 业务总经理，向 AI Group 高级副总裁 Vamsi Boppana 汇报。他将负责数据中心 GPU 产品与解决方案业务；加入前曾任 Ampere Computing 联席首席执行官及首席产品官。"
+    },
+    {
+      "id": "openai-salesforce-20261202",
+      "channel": "ai",
+      "category": "公司与人物",
+      "title": "OpenAI 与 Salesforce 扩展合作，新增销售、营销和收入运营工作流",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "publisher": "OpenAI、Salesforce",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "增强版 Salesforce 插件进入测试阶段，在 ChatGPT 和 Dots 中接入 Sales Cloud、Marketing Cloud 与 Revenue Cloud 工作流，沿用 Salesforce 权限和审批控制。Salesforce 将向全部开发者与知识工作者提供 ChatGPT Enterprise 和 Codex，并计划通过 GPT-Live 为 Slack Voice 提供语音能力。"
+    },
+    {
+      "id": "efai-europe-20261202",
+      "channel": "ai",
+      "category": "公司与人物",
+      "title": "欧洲七国与欧盟委员会启动 EFAI 非营利 AI 研究计划",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/02/europe-launches-efai-a-landmark-public-private-venture-to-pioneer-sovereign-ai-research",
+      "publisher": "法国总统府 / EFAI 发起方",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "芬兰、法国、德国、意大利、卢森堡、荷兰和波兰联合欧盟委员会启动 EFAI，计划整合公共算力与私人投资建设非营利研究实验室。包括 Schwarz Digits 和 AMD 在内的私人发起方承诺五年提供总计逾8亿欧元的算力、资金与工程支持；参与国正筹划五年内每年提供1亿 GPU 小时，正式运行目标在2027年。"
+    },
+    {
+      "id": "anthropic-public-adversarial-review-20261202",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "Anthropic 公开8月风险报告的对抗性评审节选",
+      "url": "https://www.anthropic.com/document/aug-2026-risk-report-review",
+      "publisher": "Anthropic / Daniel Ziegler、Evan Hubinger",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "Alignment Stress-Testing 团队公开了针对2026年8月风险报告的评审节选，按安全实践、风险测量和报告论证分类，并附公司处理状态。文档说明原评审写于8月，公开节选经编辑、并非完整评审的代表性样本；其中的意见归属于作者。"
+    },
+    {
+      "id": "eu-ai-prohibitions-20261202",
+      "channel": "ai",
+      "category": "政策与监管",
+      "title": "欧盟新增 AI 内容禁令开始适用，相关指南草案征求意见",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "publisher": "欧盟委员会",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "欧盟委员会确认，针对生成或操纵可识别个人的非自愿私密、露骨色情内容，以及儿童性虐待材料的两项 AI 禁令自12月2日起适用。同日启动补充指南草案咨询，拟解释适用范围、提供者与部署者责任及缓解措施，征求意见截至2027年1月8日。"
+    },
+    {
+      "id": "github-pr-target-effective-20261202",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "GitHub Actions 开始默认拦截公共仓库的 pull_request_target 事件",
+      "url": "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2/",
+      "publisher": "GitHub",
+      "publishedAt": "2026-11-02",
+      "checkedAt": "2026-12-03",
+      "facts": "GitHub 此前公告的默认防护于12月2日进入执行阶段：公共仓库的 pull_request_target 事件会被阻止，除非适用的 Actions 事件策略明确允许。私有和内部仓库不在本次默认规则范围内；该事件使用基础仓库上下文，可能访问其 Secrets。",
+      "eventAt": "2026-12-02"
+    },
+    {
+      "id": "cellgemma-20261201",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "Google 开放 CellGemma，用于预测细胞对候选干预的响应",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "publisher": "Google DeepMind / Shekoofeh Azizi、Joelle Barral",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-03",
+      "facts": "CellGemma 基于 Gemma 4 E4B，使用超过5.64亿个细胞状态训练，预测药物、细胞因子和基因扰动等干预后的表达变化。团队与学术伙伴据模型筛选候选药物，在甲状腺癌细胞系及与人源 CAR T 细胞的共培养实验中验证了提高靶点表达、增强杀伤的概念验证结果。"
+    },
+    {
+      "id": "antigravity-literature-20261201",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "Google Antigravity 增加文献数据整理与引文核查工具",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "publisher": "Google DeepMind / Anoushka Mazumdar 等",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-03",
+      "facts": "Scientific Literature 插件新增 Dataset Curator 与 Citation Checker，分别从论文、图表和补充材料提取数据，以及核查参考文献记录与引文是否支持正文主张。提取结果保留原文、页码及表格或单元格位置，并可在查看器中跳回来源；Paper Finder 同时扩展开放全文与补充材料的检索。"
+    },
+    {
+      "id": "ibm-cuga-vakra-20261201",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "IBM 公布 CUGA 在 VAKRA 上的 Agent 框架改进",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "publisher": "IBM Research / Segev Shlomov 等",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-03",
+      "facts": "团队固定使用 GPT-OSS-120B，加入逐步函数调用、可配置工具候选筛选和最终答案处理流程，并开放相关修改。IBM 报告 CUGA 在其 VAKRA 测试中超过使用相同模型的 LangGraph ReAct 基线；文中结果来自单次运行，基准专用集成保留在独立适配器中。"
+    },
+    {
+      "id": "openai-aws-cyber-20261201",
+      "channel": "ai",
+      "category": "公司与人物",
+      "title": "OpenAI 与 AWS 扩大网络安全模型与企业部署合作",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "publisher": "OpenAI、AWS",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-03",
+      "facts": "符合条件的 AWS 客户可通过 Daybreak Red 访问 GPT-6 Cyber，GPT-6.2 Cyber 计划随后进入 Amazon Bedrock。双方还公布联合驻场工程支持，并通过 AWS AI Factories 将 OpenAI 模型服务带到客户数据中心，推理在客户安全边界内处理。"
+    },
+    {
+      "id": "qwen-audio31-live-20261130",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Qwen 发布 Audio-3.1-Live，支持实时语音与后台任务并行",
+      "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+      "publisher": "Alibaba Qwen",
+      "publishedAt": "2026-11-30",
+      "checkedAt": "2026-12-03",
+      "facts": "Qwen 官方介绍全双工实时语音模型 Audio-3.1-Live，可接入自定义后台模型与业务 Agent 系统，并已提供 QwenCloud 体验入口。模型以交错双流对齐用户音频和助手状态，结合轮次控制、连续生成与实时任务框架，在对话进行时继续推理和工具调用。"
+    },
+    {
+      "id": "adp-november-20261202",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "ADP：美国11月私营部门就业增加7.6万人",
+      "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+      "publisher": "ADP Research、Stanford Digital Economy Lab",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "ADP 发布2026年11月私营部门就业估计，较前月增加7.6万人，其中服务部门增加7.3万人，商品生产部门增加0.3万人。基于其薪资交易数据，基本薪资同比增长3.3%、总薪资增长4.8%；报告采用覆盖逾2,600万美国私营部门雇员的匿名周度工资数据。"
+    },
+    {
+      "id": "pbc-november-liquidity-20261202",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "人民银行披露11月工具投放：MLF净回笼2,000亿元",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/5727710/2026120217312148497/index.html",
+      "publisher": "中国人民银行货币政策司",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "11月中期借贷便利投放8,000亿元、回笼10,000亿元，净回笼2,000亿元；抵押补充贷款净投放1,045亿元，其他结构性工具净投放5,847亿元。公开市场国债买卖净投放1,500亿元，隔夜逆回购净投放835亿元，其他期限逆回购净回笼5,490亿元，均为当月流量。"
+    },
+    {
+      "id": "finma-risk-monitor-20261202",
+      "channel": "quant",
+      "category": "政策与监管",
+      "title": "FINMA 发布年度风险监测，专章讨论前沿 AI 与基础设施融资",
+      "url": "https://www.finma.ch/en/documentation/finma-publications/addresses-and-specialist-articles/referate-folder/20261202-rede-stefan-walter-mk-rm26/",
+      "publisher": "FINMA / Stefan Walter",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "FINMA 发布2026年风险监测报告，概括瑞士金融市场八类主要风险。首席执行官 Stefan Walter 在发布会上表示，预计其他信贷、制裁和网络风险未来三年上升；今年专章讨论前沿 AI 的网络脆弱性、治理与风险管理，以及 AI 基础设施融资债务增加。"
+    },
+    {
+      "id": "iex-dark-remove-order-20261202",
+      "channel": "quant",
+      "category": "政策与监管",
+      "title": "SEC 刊登 IEX 新增 Dark Remove Only 订单指令的规则备案",
+      "url": "https://www.sec.gov/files/rules/sro/iex/2026/34-107032.pdf",
+      "publisher": "美国 SEC、Investors Exchange",
+      "publishedAt": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "facts": "SEC 公布 IEX 于11月19日提交的 SR-IEX-2026-49 规则变更备案，拟在规则11.190(b)(22)中加入可选的 Dark Remove Only 指令。备案同时调整相关订单与交易条款；SEC 以提交及立即生效通知的形式刊登，并就规则变更公开征求意见。"
+    },
+    {
+      "id": "portfolio-training-constraints-20261201",
+      "channel": "quant",
+      "category": "论文与研究",
+      "title": "预印本比较端到端组合学习中的做空约束",
+      "url": "https://arxiv.org/abs/2612.02021",
+      "publisher": "Christian Abou Hamad、Dorian Delacour 等 / Université Paris-Saclay",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-03",
+      "facts": "作者在2000—2025年美股数据、每次调仓1,000只股票的设定中，比较同一协方差网络采用无约束、只做多及有限做空训练的结果。其历史实验中，各模型用于只做多组合时风险相近；只做多训练的模型转用于多空组合时，已实现方差约增加30%，论文分析了约束导致部分协方差元素缺少直接梯度的现象。"
+    },
+    {
+      "id": "crypto-etf-options-flow-20261201",
+      "channel": "quant",
+      "category": "论文与研究",
+      "title": "预注册研究未发现加密 ETF 期权流量的大幅周末预测效应",
+      "url": "https://arxiv.org/abs/2612.02319",
+      "publisher": "Henry Zhang",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-03",
+      "facts": "预印本使用2025年7月至2026年9月的60个周末，对六只相关 ETF 的期权成交记录构造12个周五信号、检验七类周末目标，没有结果通过预先规定的多重比较门槛。作者说明该样本只能排除较大效应；后续探索得到的逆向信号被登记为固定规则，进入前向检验。"
+    },
+    {
+      "id": "market-impact-cost-kernels-20261201",
+      "channel": "quant",
+      "category": "论文与研究",
+      "title": "市场冲击博弈研究给出凸衰减核下的临界交易成本证明",
+      "url": "https://arxiv.org/abs/2612.01403",
+      "publisher": "Akash Deep、Svetlozar T. Rachev",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-03",
+      "facts": "预印本研究离散时间、暂态价格冲击下的二次交易成本，在非负、凸、非增且非常数的衰减核条件下证明均衡策略基向量的非负性阈值。论文同时给出仅有正定性或单调性不足的反例，并发布精确算术检查代码及支持部分分析的 Lean 形式化文件。"
+    }
+  ]
+}

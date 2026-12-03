@@ -1335,5 +1335,79 @@
     "why": "以负面和不显著结果展示信号验证：准确率、收益和预测误差回答不同问题。两只股票及特定历史窗口的结果不能推广为所有新闻情绪策略都无效。",
     "readFocus": "检查新闻发布滞后、窗口内拟合、零收益基线与样本外比较，再对照原始准确率和类别平衡指标。沿公开代码核对时间切分与数据处理顺序，区分局部危机阶段收益和可重复的总体增量。",
     "track": "frontier"
+  },
+  {
+    "id": "ai2-molmoweb2-open-rl-2026",
+    "title": "MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "publisher": "Ai2 / Kyle Wiggers",
+    "kind": "blog",
+    "publishedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
+    "conceptIds": [
+      "A1",
+      "L2",
+      "I2",
+      "E2"
+    ],
+    "level": "拓展",
+    "why": "把网页轨迹准备、异步强化学习和整段轨迹评分放在同一实验中，便于理解浏览器环境怎样改变训练组织方式。结果属于特定模型、网站和评审配置下的团队实验。",
+    "readFocus": "比较两阶段监督训练与强化学习后的指标，核对网站环境、GPT-6 Luna 评审器和不同公开榜单的口径。关注34,000条轨迹、拒答样本与异步执行分别承担什么作用。",
+    "track": "frontier"
+  },
+  {
+    "id": "ibm-cuga-vakra-harness-2026",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "publisher": "IBM Research / Segev Shlomov 等",
+    "kind": "blog",
+    "publishedAt": "2026-12-01",
+    "checkedAt": "2026-12-03",
+    "conceptIds": [
+      "A1",
+      "A2",
+      "A4",
+      "E3"
+    ],
+    "level": "拓展",
+    "why": "固定模型后比较工具候选筛选、逐步执行和答案处理，展示 Agent 框架可以成为独立实验变量。单次基准结果与粗略收益分解需要分开阅读，不能直接作为因果贡献。",
+    "readFocus": "从 Harvard 示例跟踪中间结果怎样传入下一工具，再比较 code-first 与 function calling 两种执行模式。读结果表及限制，检查初始分数估计、单次运行和基准专用适配器的边界。",
+    "track": "frontier"
+  },
+  {
+    "id": "eva-multilingual-voice-evaluation-2026",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "publisher": "ServiceNow AI / Tara Bogavelli 等",
+    "kind": "blog",
+    "publishedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
+    "conceptIds": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "level": "拓展",
+    "why": "语言变化会同时改变实体识别、工具参数和对话礼貌要求，英语总分不足以描述多语言服务质量。本研究将业务任务保持一致，展示评价口径与本地化之间的取舍。",
+    "readFocus": "核对九种语言的数据本地化、语言相关评审指引和 pass@1、跨语言全通过指标。特别比较英文三次与其他语言一次的试验预算，并检查模拟来电者和 LLM 评审带来的限制。",
+    "track": "frontier"
+  },
+  {
+    "id": "portfolio-learning-constraints-2026",
+    "title": "Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?",
+    "url": "https://arxiv.org/abs/2612.02021",
+    "publisher": "Christian Abou Hamad 等 / Université Paris-Saclay",
+    "kind": "preprint",
+    "publishedAt": "2026-12-01",
+    "checkedAt": "2026-12-03",
+    "conceptIds": [
+      "Q3",
+      "Q5",
+      "E3"
+    ],
+    "level": "拓展",
+    "why": "训练时的投资约束可能改变协方差模型获得的梯度，组合层面的好结果也可能掩盖风险估计问题。该预印本用相同网络与不同训练约束比较这一现象，结论受历史样本与组合设定限制。",
+    "readFocus": "先读摘要中的三种训练规则与只做多、多空两类测试组合，再在全文核对股票池、调仓和成本处理。沿零梯度解释分析未持仓股票如何影响学习，不把历史方差差异当作未来收益保证。",
+    "track": "frontier"
   }
 ]
