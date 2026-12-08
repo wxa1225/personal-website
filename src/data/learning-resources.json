@@ -1409,5 +1409,94 @@
     "why": "训练时的投资约束可能改变协方差模型获得的梯度，组合层面的好结果也可能掩盖风险估计问题。该预印本用相同网络与不同训练约束比较这一现象，结论受历史样本与组合设定限制。",
     "readFocus": "先读摘要中的三种训练规则与只做多、多空两类测试组合，再在全文核对股票池、调仓和成本处理。沿零梯度解释分析未持仓股票如何影响学习，不把历史方差差异当作未来收益保证。",
     "track": "frontier"
+  },
+  {
+    "id": "minimax-forge-v2-2026",
+    "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
+    "url": "https://www.minimax.io/blog/forge-v2",
+    "publisher": "MiniMax",
+    "kind": "blog",
+    "publishedAt": "2026-12-04",
+    "conceptIds": [
+      "L2",
+      "I2",
+      "I1"
+    ],
+    "level": "拓展",
+    "why": "Agent 训练把推理、环境执行与参数更新连接起来，任务时长差异会放大资源闲置。MiniMax 的工程报告提供预测调度、角色切换和检查点服务的一种实现，性能结论仍属于其模型与集群配置。",
+    "readFocus": "沿 EPD 调度、AFlow 运行框架与检查点服务三个部分追踪任务生命周期。比较半异步更新如何处理慢任务，以及推理中编码、预填充和解码角色如何调度，再核对吞吐指标所用硬件和基线。",
+    "checkedAt": "2026-12-08",
+    "track": "frontier"
+  },
+  {
+    "id": "hf-harness-adapters-2026",
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "publisher": "Hugging Face / Ben Burtenshaw 等",
+    "kind": "blog",
+    "publishedAt": "2026-12-07",
+    "conceptIds": [
+      "L2",
+      "A1",
+      "E1"
+    ],
+    "level": "拓展",
+    "why": "相同基础模型在不同工具框架下可能形成不同的行动习惯，这项工作用 LoRA 将框架适应单独作为训练目标。评测同时受到重试次数、任务时限和推理预算影响。",
+    "readFocus": "从冻结基座、AsyncGRPO、隔离环境和验证器读起，区分任务完成奖励与工具效率奖励。核对 Terminal-Bench 2.1 的89个任务、每题三次中至少一次成功、高思考预算和每次一小时时限，再比较不同框架适配器。",
+    "checkedAt": "2026-12-08",
+    "track": "frontier"
+  },
+  {
+    "id": "anthropic-social-science-rct-2026",
+    "title": "Can coding agents accelerate social science?",
+    "url": "https://www.anthropic.com/research/social-science-rct",
+    "publisher": "Anthropic / Thomas Lyttelton、Maxim Massenkoff、Nathan Wilmers",
+    "kind": "blog",
+    "publishedAt": "2026-12-07",
+    "conceptIds": [
+      "E3",
+      "E2"
+    ],
+    "level": "拓展",
+    "why": "随机提供工具使用权可以帮助区分采用者的自选择与工具本身的影响。项目启动、论文数量和模型评审质量对应不同结果变量，六个月观察不能回答全部长期影响。",
+    "readFocus": "先分清随机试用组、对照组与另行追踪的早期采用者，再对照获得使用权、实际使用和产出的关系。检查14%项目增量的统计口径，并查看自动论文评分怎样构造、能否代表研究质量。",
+    "checkedAt": "2026-12-08",
+    "track": "frontier"
+  },
+  {
+    "id": "llm-lookahead-bias-methods-2026",
+    "title": "Lookahead Bias in Large Language Models: Measurement and Mitigation",
+    "url": "https://arxiv.org/abs/2612.05165",
+    "publisher": "Joseph Engelberg 等 / arXiv",
+    "kind": "preprint",
+    "publishedAt": "2026-12-03",
+    "conceptIds": [
+      "Q1",
+      "Q2",
+      "Q5"
+    ],
+    "level": "拓展",
+    "why": "历史新闻研究即使按日期切分，也可能受到模型预训练知识泄漏影响。该预印本比较文本去标识与按时间训练模型等路线，提供检查金融 LLM 前视偏差的方法线索。",
+    "readFocus": "先阅读摘要中的方法分类与新闻预测股票收益场景，再在全文逐项核对模型训练截止时间、实体标识处理和收益标签。区分降低可识别性、改变预测任务与控制真实时间信息集合。",
+    "checkedAt": "2026-12-08",
+    "track": "frontier"
+  },
+  {
+    "id": "chronos3-natural-language-2026",
+    "title": "Introducing Chronos-3: Steering Forecasts with Natural Language",
+    "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+    "publisher": "Amazon Science / Chronos 团队",
+    "kind": "blog",
+    "publishedAt": "2026-12-04",
+    "conceptIds": [
+      "Q1",
+      "Q5",
+      "E1"
+    ],
+    "level": "拓展",
+    "why": "文字中的事件、约束和业务背景可以作为时间序列之外的预测输入。Chronos-3 将文本转换、条件编码与聚合量预测分开介绍，便于检查文字信息是否真实可在预测时获得。",
+    "readFocus": "沿自然语言转为受约束表达、文本前缀和数值序列的路径阅读，比较逐点预测与总和、极值预测的不确定性。核对评估中的真实与模拟数据组成，以及文字背景的可用时间，避免把未来描述当作先验。",
+    "checkedAt": "2026-12-08",
+    "track": "frontier"
   }
 ]
