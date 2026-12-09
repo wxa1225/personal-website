@@ -1,0 +1,341 @@
+{
+  "date": "2026-12-09",
+  "title": "12月9日前沿简报",
+  "summary": "Google 发布 Nano Banana 3，阿里公布 HappyWan，百灵开放 Ling-3.2-flash 权重；科学检索、机器人模型与 Agent 工具继续更新。中国11月物价和外贸、美国生产率与贸易数据，以及欧盟云服务监管和量化研究同步收录。",
+  "checkedAt": "2026-12-09",
+  "coverage": {
+    "start": "2026-12-02",
+    "end": "2026-12-09",
+    "note": "本期按实际时钟于北京时间12月9日13:26核验整理，优先检查上期之后及最近24小时的信息，并回看近一周补漏。已检索国内外模型产品、Agent与开发工具、开源、研究、算力、公司人物、量化、宏观市场和监管；同一发布的多篇产品文章合并报道，论文按首次提交日标注，模型上架、权重上传与发布文章的日期分别核对。",
+    "gaps": [
+      "未全量覆盖X、微信公众号、付费媒体和全部代码仓库；没有取得可核验原文的数学突破、模型排名和融资传闻未收录。",
+      "中国外贸采用新华社公开报道的政府网站转载，保留转载日期及12月8日数据发布事件日期；香港证监会部分动态公告在网页抓取及只读浏览器中未返回正文，未据此写入个案结论。",
+      "本期不含实时行情或完整市场收盘综述；尚未到公布时间的央行决议、美国11月CPI及公司财报未当作已发生事件。"
+    ]
+  },
+  "items": [
+    {
+      "id": "google-nano-banana3-20261208",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Google 发布 Nano Banana 3，增加对象级编辑、分层与透明背景",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "publisher": "Google DeepMind / Bea Alessio、Nicole Segaran",
+      "publishedAt": "2026-12-08",
+      "facts": "Nano Banana 3 可根据点击、涂画或文字选择图中对象，并把背景、对象和文字拆为可编辑图层，支持透明背景和多轮修改。模型原生输出1K或2K图像，可放大至4K和8K，开始向 Gemini、Flow、API 及部分创作工具推出；生成或编辑的图像附带 SynthID 水印与 C2PA 凭据。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "alibaba-happywan-20261208",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "阿里公布 HappyWan，支持45秒视频及多模态参考",
+      "url": "https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855",
+      "publisher": "阿里巴巴 / Shao Xiaoyi、Claire Mo",
+      "publishedAt": "2026-12-08",
+      "facts": "阿里12月8日的发布文章介绍 HappyWan 可在一次生成中输出最长45秒视频，并接受最多70份图片、视频或音频参考，支持多语言内容与局部时间段编辑。模型已在百炼、Qwen Cloud 和官方网站提供；百炼上架日志将标准版与优速版 happywan-prime 的上架日期记录为12月7日。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "qwen-audio31-understanding-20261208",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "百炼上架 Qwen-Audio-3.1-Understanding，整合转写与通用音频理解",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "publisher": "阿里云百炼",
+      "publishedAt": null,
+      "eventAt": "2026-12-08",
+      "facts": "百炼华北2（北京）的模型上架记录显示，Qwen-Audio-3.1-Understanding 于12月8日加入服务。该音频语言模型整合语音识别、多人录音分角色转写，以及语音、环境声和音乐的内容理解。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "claude-quickbooks-plugins-20261208",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "Claude 推出 QuickBooks 总账插件及会计师套件测试版",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "publisher": "Anthropic / Intuit",
+      "publishedAt": "2026-12-08",
+      "facts": "QuickBooks in Claude 插件增加总账读写能力，可用于交易分类、账单管理和账户对账，面向美国所有 Claude 计划提供，部分功能取决于 QuickBooks 套餐。同步推出的 Intuit Accountant Suite 美国测试版支持会计师管理多个客户的账簿；产品支持审阅变更，并用可追踪标识将账务变更关联到相应对话。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "anthropic-dwarf-planet-candidate-20261208",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "Anthropic 公开 Claude 辅助搜寻矮行星候选体的过程",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "publisher": "Anthropic / Nolan Koblischke",
+      "publishedAt": "2026-12-08",
+      "facts": "多伦多大学博士生 Nolan Koblischke 在 Anthropic 研究文章中报告，Claude 编写移位叠加程序，在公开 TESS 数据中找到一个矮行星候选体，并从其他年份及地面巡天图像中追踪其位置。作者又用未参与轨道拟合的 Subaru 存档图像核对预测位置，并向小行星中心提交测量；MIT 团队在独立搜索中也发现了同一候选体。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "ai2-specter3-20261208",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "Ai2 发布 SPECTER3 科学检索嵌入模型与 SPECTER-Bench",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "publisher": "Ai2 / Kyle Wiggers",
+      "publishedAt": "2026-12-08",
+      "facts": "Ai2 开放四种规模从2.7亿到40亿参数的 SPECTER3 嵌入模型，并发布训练数据和评估代码，覆盖论文全文、段落与专利检索。模型支持最长32,000 token 文档、任务指令与后交互检索等设计；配套 SPECTER-Bench 扩充了专利、近期论文和研究 Agent 查询任务。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "github-actions-log-secrets-ga-20261208",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "GitHub Actions 工作流日志密钥扫描正式可用",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+      "publisher": "GitHub",
+      "publishedAt": "2026-12-08",
+      "facts": "GitHub 为购买 Secret Protection 或 Advanced Security 的 Enterprise Cloud 客户正式提供 Actions 日志密钥扫描，管理员启用后会扫描新完成的工作流并生成告警。功能仅检查受支持的提供商密钥格式，不回扫既有日志，也不覆盖通用、自定义或 AI 检出的模式；告警不会自动移除日志中的凭据。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "aws-ai-cost-governance-20261208",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "AWS 推出分钟级 AI 成本看板与预算控制",
+      "url": "https://aws.amazon.com/blogs/aws-cloud-financial-management/ai-cost-governance/",
+      "publisher": "AWS / Adam Richter、Koushik Das",
+      "publishedAt": "2026-12-08",
+      "facts": "AWS Billing and Cost Management 新增覆盖 Bedrock、Quick 与 Kiro 的 AI 成本视图及预算告警，使用量可在数分钟内反映到看板。Bedrock 的账户级预算可阻止选定关联账户的新用量，用户和群组预算仍处于仅告警的预览阶段；新功能不另收费，暂不覆盖中国区和 GovCloud。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "odyssey-b200-inference-retrospective-20261208",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "Odyssey 与 AWS 披露世界模型迁移 B200 的推理优化过程",
+      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "publisher": "Odyssey / AWS / Fabian Güra 等",
+      "publishedAt": "2026-12-08",
+      "facts": "团队报告 Odyssey-2 Max 从 H100 迁至 EC2 P6-B200 后，直接迁移的速度由6.3 FPS升至10.0 FPS，再通过原生精度优化达到13.3 FPS。工程复盘分析了内核启动、GPU空闲和 Blackwell 特定优化，并说明后续采用优化后的 MXFP8 内核弥补与16 FPS目标之间的差距。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "hf-post-quantum-ssh-rotation-20261208",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "Hugging Face 宣布12月9日17时轮换 SSH 主机密钥",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "publisher": "Hugging Face / Adrien",
+      "publishedAt": "2026-12-08",
+      "facts": "Hugging Face 计划于12月9日09:00 UTC（北京时间17:00）轮换 hf.co、ssh.hf.space 和 ssh.hf.jobs 的 SSH 主机密钥，并在新密钥组中加入后量子主机密钥。公告同时说明这些端点将拒绝 SHA-1 RSA 签名，使用 SHA-2 的 RSA 密钥继续有效；HTTPS 和令牌访问不受这次轮换影响。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "amd-leadership-transitions-20261208",
+      "channel": "ai",
+      "category": "公司与人物",
+      "title": "AMD 调整技术、AI 与数据中心领导团队",
+      "url": "https://newsroom.amd.com/news/amd-executive-appointments-leadership-transitions/",
+      "publisher": "AMD",
+      "publishedAt": "2026-12-08",
+      "facts": "AMD 宣布 Mark Papermaster 升任总裁兼首席技术官，Dan McNamara 负责数据中心解决方案集团，Vamsi Boppana 领导扩大的 AI 集团；李飞飞以执行副总裁兼首席科学家身份领导 AMD Research。公司同时宣布 Forrest Norrod 计划于2027年9月退休并在1月交接运营职责，David Wang 计划于2027年3月退休。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "cohere-transcribe2-20261207",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "Cohere 发布 Transcribe 2 与450M参数 Nano 语音识别模型",
+      "url": "https://docs.cohere.com/v2/changelog/transcribe-2",
+      "publisher": "Cohere",
+      "publishedAt": "2026-12-07",
+      "facts": "Cohere 开放2B参数的 Transcribe 2 和450M参数的 Transcribe 2 Nano，两者均采用 Apache 2.0 许可，并支持中文、英语等14种语言。新版提供词级时间戳、自动语言检测，以及保留口语或删除重复和填充词的两种转写模式，也可通过音频转写 API 使用。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "ling32-flash-open-weights-20261207",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "蚂蚁 inclusionAI 开放 Ling-3.2-flash 多模态权重",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "publisher": "蚂蚁 inclusionAI",
+      "publishedAt": null,
+      "eventAt": "2026-12-07",
+      "facts": "公开模型仓库的提交记录显示，Ling-3.2-flash 权重于12月7日上传，模型卡标注 MIT 许可，并提供 SGLang 和 vLLM 部署说明。模型采用5600亿总参数、每 token 激活250亿参数的混合专家架构，接收文字、图像和视频；其100万 token 部署配置使用 YaRN 上下文扩展。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "omai-vlx-decide-report-20261207",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "OmAI 公开 VLX-Decide 报告，用单次前向计算选择多模态候选动作",
+      "url": "https://arxiv.org/abs/2612.11416",
+      "publisher": "OmAI / Tiancheng Zhao、Peng Liu 等",
+      "publishedAt": "2026-12-07",
+      "facts": "VLX-Decide 将指令、多模态观察和候选选项映射为概率分布，使用混合读出机制结合答案编码预测与候选表示匹配，训练2B和27B两个版本。团队同时提出含4,400个图像和视频决策的 MADI 基准，并报告在其保留测试集上，27B模型得分85.9、2B模型得分80.4。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "interoperable-context-letter-20261207",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "OpenAI、微软、英伟达与 Notion 联署 Agent 上下文互操作倡议",
+      "url": "https://interoperable-context.org/letter",
+      "publisher": "OpenAI、Microsoft、NVIDIA、Notion",
+      "publishedAt": null,
+      "eventAt": "2026-12-07",
+      "facts": "四家公司在标注12月7日更新的联合信中承诺采用、扩展或共同制定标准，使知识库、插件、技能、指令和文档能够在不同 Agent 之间复用，并邀请行业参与工作组。信中将 MCP、AGENTS.md、Agent Skills 和 Agent Plugins 列为已有基础，同时说明会话历史、记忆和其他内部状态可以继续由用户及平台保留私密性。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "meta-muse-eu-launch-20261207",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Meta 将个人 Agent Muse 扩展至欧盟",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "publisher": "Meta",
+      "publishedAt": "2026-12-07",
+      "facts": "Meta 宣布 Muse 向欧盟18岁及以上用户开放，可在 iOS、Android、网页及 WhatsApp 中使用，并加入当地品牌和零售服务连接。Muse 可跨连接应用与网站执行任务、创建个人工具或追踪目标，提供免费用量和可选订阅；Meta 表示发送邮件和购买等重要操作需要用户批准。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "amd-robotec-acquisition-20261207",
+      "channel": "ai",
+      "category": "公司与人物",
+      "title": "AMD 宣布收购机器人仿真企业 Robotec.ai",
+      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "publisher": "AMD",
+      "publishedAt": "2026-12-07",
+      "facts": "AMD 宣布收购 Robotec.ai，将其机器人仿真技术与 AMD 计算产品结合。公司称这项整合面向机器人和自主系统开发，重点是简化测试与加快产品开发流程。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "spirit18-robot-model-20261202",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "千寻智能发布 Spirit v1.8，开放机器人模型与配套资源",
+      "url": "https://www.spirit-ai.com/research/spirit-v1-8",
+      "publisher": "千寻智能（Spirit AI）",
+      "publishedAt": "2026-12-02",
+      "facts": "Spirit v1.8 通过 UMI 与跨机器人形态数据混合训练改进动作学习，并提供 Moz1 基础模型和 Franka 微调模型等开放资源。团队报告，在相近模型规模的比较中，新版以500小时预训练数据取得的动作预测误差低于 Spirit v1.5 使用5,000小时数据的结果；文章另展示了每任务100次示范微调后的家庭操作任务。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "orgworld-benchmark-20261202",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "ORGWorld 用模拟公司完整工作日评测 Agent 协作与任务履行",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "publisher": "Yingpeng Ma、Yifei Leng 等 / arXiv",
+      "publishedAt": "2026-12-02",
+      "facts": "ORGWorld 构建56个模拟公司环境，每个包含九小时工作日、九套业务系统、公司手册和15位模拟同事，要求 Agent 同时处理日常职责与跨部门项目。评测只有在完成全部职责且没有发生禁止行为时才判定工作日成功；作者比较18个模型，报告 Claude Fable 5.2 与 Gemini 4 Carbon 的成功率分别为69.6%和55.4%。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "china-november-cpi-ppi-20261209",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "中国11月 CPI 同比上涨0.6%，PPI 同比上涨5.3%",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html",
+      "publisher": "国家统计局 / 董莉娟",
+      "publishedAt": "2026-12-09",
+      "facts": "国家统计局9:30公布，11月 CPI 同比上涨0.6%、环比下降0.2%，扣除食品和能源的核心 CPI 同比上涨0.8%。PPI 同比上涨5.3%，涨幅较10月回落0.4个百分点，环比由上月上涨0.7%转为下降0.3%。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "china-jan-nov-trade-20261208",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "中国前11个月货物贸易进出口49.8万亿元，同比增长20.8%",
+      "url": "https://www.jcgov.gov.cn/dtxx/gnyw/202612/t20261209_2420674.shtml",
+      "publisher": "新华社 / 潘洁；晋城市人民政府转载",
+      "publishedAt": "2026-12-09",
+      "eventAt": "2026-12-08",
+      "facts": "据新华社报道，海关总署12月8日公布，前11个月中国货物贸易进出口总值49.8万亿元人民币，同比增长20.8%；11月当月进出口4.99万亿元，同比增长27.8%。前11个月进口20.93万亿元，同比增长24.6%，机电产品出口18.74万亿元，同比增长25.9%。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "us-productivity-q3-revised-20261208",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "美国三季度非农商业生产率增速上修至4.9%的季调年率",
+      "url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "publisher": "美国劳工统计局（BLS）",
+      "publishedAt": "2026-12-08",
+      "facts": "BLS 将2026年三季度非农商业部门劳动生产率的环比季调折年增速由初值3.6%上修至4.9%，单位劳动成本的同口径变动由下降0.7%修订为下降2.0%。与上年同季相比，生产率增长2.4%，单位劳动成本增长1.8%；制造业生产率的环比季调折年变动则修订为下降0.5%。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "us-october-trade-20261208",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "美国10月商品与服务贸易逆差扩大至1,203亿美元",
+      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "publisher": "美国经济分析局（BEA）/ 人口普查局",
+      "publishedAt": "2026-12-08",
+      "facts": "美国10月商品与服务贸易逆差为1,203亿美元，9月修订值为1,045亿美元；10月出口3,314亿美元、进口4,516亿美元，进口增幅高于出口。数据经过季节调整、未扣除价格变化；商品逆差为1,503亿美元，服务顺差为300亿美元。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "eu-cloud-dma-gatekeepers-20261208",
+      "channel": "quant",
+      "category": "政策与监管",
+      "title": "欧盟将 AWS 和 Azure 指定为《数字市场法》云服务守门人",
+      "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+      "publisher": "欧盟委员会",
+      "publishedAt": "2026-12-08",
+      "facts": "欧盟委员会将亚马逊的 AWS 和微软的 Azure 指定为《数字市场法》下首批云计算服务守门人，决定来自2025年11月启动的两项调查。两家公司有六个月时间使相关云服务符合适用义务；委员会关于现行义务是否足以处理云市场竞争问题的另一项调查仍在进行。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "millennium-openai-agreement-20261208",
+      "channel": "quant",
+      "category": "公司与人物",
+      "title": "Millennium 与 OpenAI 签署多年扩展合作协议",
+      "url": "https://openai.com/index/millennium-expands-openai-access/",
+      "publisher": "OpenAI / Millennium",
+      "publishedAt": "2026-12-08",
+      "facts": "Millennium 与 OpenAI 扩大多年合作，为员工增加 ChatGPT、Codex 与 OpenAI 专业支持的使用。OpenAI 表示，其应用 AI 工程师将继续与 Millennium 技术和业务团队合作，围绕投资研究、分析及运营等工作流寻找应用场景。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "swell-disclosure-equity-features-20261207",
+      "channel": "quant",
+      "category": "量化研究",
+      "title": "SWELL 将 LLM 对公司披露的判断蒸馏为可持续更新的股票特征",
+      "url": "https://arxiv.org/abs/2612.11667",
+      "publisher": "Olivier Gandouet、Paul Kelendji 等 / arXiv",
+      "publishedAt": "2026-12-07",
+      "facts": "SWELL 先让 LLM 判断少量披露段落，再用冻结嵌入上的轻量分类器将判断推广到披露语料和后续文件，减少持续调用 LLM 的需求。作者报告，在按公司分组的交叉验证中，该方法在67种研究意图中的61种优于嵌入检索，并以因子暴露、时间持续性和外部市场敏感性检查生成的股票特征。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "index-rebalancing-private-inventories-20261207",
+      "channel": "quant",
+      "category": "量化研究",
+      "title": "指数调仓研究把私有持仓与交易冲击纳入预测价值分析",
+      "url": "https://arxiv.org/abs/2612.11507",
+      "publisher": "Khizar Qureshi、Jose Blanchet / arXiv",
+      "publishedAt": "2026-12-07",
+      "facts": "预印本构建两位交易者、两次交易及最终平仓的模型，交易者知道自身持仓，并从观察到的订单推断对手持仓，作者据此推导两类完美贝叶斯均衡。研究还使用15次美国市场 MSCI 审核周期的资金流估计与股票收益检验公告后收益预测，并将校准固定在训练数据上。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "grpo-execution-reward-normalization-20261206",
+      "channel": "quant",
+      "category": "量化研究",
+      "title": "执行策略研究分析 GRPO 按订单归一化如何改变成本权重",
+      "url": "https://arxiv.org/abs/2612.09851",
+      "publisher": "Nilay Tiwari / arXiv",
+      "publishedAt": "2026-12-06",
+      "facts": "作者在 Almgren–Chriss 最优执行模型中分析 GRPO 的奖励归一化，指出逐订单标准化会削弱订单金额及风险尺度对训练更新的影响。在无市场价格噪声、所有订单共用执行计划模型的实验中，训练后 GRPO 的风险调整总成本较 RLOO 高12.7%；加入市场价格噪声后差异缩至2.1%，统计上不显著。",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "event-contract-position-limits-20261207",
+      "channel": "quant",
+      "category": "量化研究",
+      "title": "事件合约研究比较金额限额与合约数量限额的风险约束",
+      "url": "https://arxiv.org/abs/2612.10349",
+      "publisher": "Maksym Nechepurenko / arXiv",
+      "publishedAt": "2026-12-07",
+      "facts": "预印本比较按投入金额和按合约数量设置头寸限制时允许的敞口，并利用公开成交及未平仓量推导充分融资头寸的买入成本和名义结算金额界限。作者以演讲词语市场及财报电话会词语合约为样本，分析低成本取得大量合约与影响事件结果的经济激励之间的关系。",
+      "checkedAt": "2026-12-09"
+    }
+  ]
+}
