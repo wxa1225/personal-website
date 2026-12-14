@@ -1666,5 +1666,61 @@
     "why": "论文把信号研究的试验轨迹、候选选择与重放纳入评估，并报告节省计算与样本外质量的不同结果。",
     "readFocus": "追踪候选记录、冻结提名和独立确认，区分时间外推与股票外推；核对相同 token 预算、置信区间及重放失败，注意未检出差异不等于证明等价，成本前 IC 也不等于交易收益。",
     "track": "frontier"
+  },
+  {
+    "id": "zaya15-self-speculative-diffusion-2026",
+    "title": "ZAYA1.5-8B-Diffusion: Fast Agentic Diffusion",
+    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "publisher": "Zyphra / Robert Washbourne、Rishi Iyer 等",
+    "kind": "blog",
+    "publishedAt": "2026-12-10",
+    "checkedAt": "2026-12-14",
+    "conceptIds": ["M3", "I1", "L2"],
+    "level": "拓展",
+    "why": "文章提供共享权重起草、校验与后训练协同的具体实现，并用同权重自回归模式隔离解码方法的收益。",
+    "readFocus": "画出当前草稿校验与下一轮掩码画布的依赖，追踪接受规则如何保持采样分布；再核对 B200、FP8、并发数和缓存设置，区分单请求速度、总吞吐与端到端任务耗时。",
+    "track": "frontier"
+  },
+  {
+    "id": "zyphra-deepseek-mi300x-serving-2026",
+    "title": "Optimizing DeepSeek-V4.1-Flash on AMD MI300X",
+    "url": "https://www.zyphra.com/our-work/optimizing-deepseek-v4.1-flash-on-amd-mi300x",
+    "publisher": "Zyphra",
+    "kind": "blog",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-14",
+    "conceptIds": ["I1", "M3", "E3"],
+    "level": "拓展",
+    "why": "这份工程复盘把多轮编程负载、内核优化与正确性修复放在同一测量框架中。",
+    "readFocus": "先确认 TP2 副本、路由器和 CPU 缓存是否在两组实验保持一致，再分解通信、融合内核与推测解码的贡献；分别读取首 token 延迟、用户速度分位数与总吞吐，并检查正确性门槛。",
+    "track": "frontier"
+  },
+  {
+    "id": "pyrua-coder-python-embodied-agents-2026",
+    "title": "PyRUA-Coder：用 Python 动作与残余上下文推理构建具身 Agent",
+    "url": "https://arxiv.org/abs/2612.17172",
+    "publisher": "Ruiyang Si、Guodong Lv、Jiayu Huang 等 / arXiv",
+    "kind": "preprint",
+    "publishedAt": "2026-12-10",
+    "checkedAt": "2026-12-14",
+    "conceptIds": ["A1", "A2", "C3", "L2"],
+    "level": "拓展",
+    "why": "研究把动作代码、短注释和跨步骤信息保留一起训练，提供具身任务中压缩推理轨迹的案例。",
+    "readFocus": "追踪可执行动作与注释分别承载什么信息，核对蒸馏和强化学习的数据来源；将仿真任务、未见仿真环境及少量实体机器人测试分开，比较相同模型规模下的成功率、token 与延迟。",
+    "track": "frontier"
+  },
+  {
+    "id": "gmm-portfolio-risk-measurement-2026",
+    "title": "Portfolio Risk Measurement and Optimization Based on Gaussian Mixture Models",
+    "url": "https://arxiv.org/abs/2612.14586",
+    "publisher": "Zhaolin Hu、Jing Li、Shushang Zhu、Wenchu Zhang / arXiv",
+    "kind": "preprint",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-14",
+    "conceptIds": ["Q3", "Q2"],
+    "level": "拓展",
+    "why": "论文把收益分布建模与风险优化连接起来，可用于研究分布假设如何影响组合目标和求解形式。",
+    "readFocus": "核对混合分量的估计方式以及 CVaR、熵风险度量的解析条件，再阅读核密度与正则化的对应关系；将数值求解结果与样本外风险校准分开，不把模型内优化效果当作交易收益。",
+    "track": "frontier"
   }
 ]

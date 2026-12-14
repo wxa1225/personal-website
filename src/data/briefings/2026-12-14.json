@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-14",
+  "title": "12月14日前沿简报",
+  "summary": "OpenAI 数学仓库新增12份研究手稿，ETA0 发布完整 BF16 检查点，GitHub 开放结构化决策模型；扩散解码、AMD 推理优化、具身 Agent 和脑信号模型同步更新。央行今日逆回购、政策会议、IEA 油市展望及组合风险等量化研究一并收录。",
+  "checkedAt": "2026-12-14",
+  "coverage": {
+    "start": "2026-12-07",
+    "end": "2026-12-14",
+    "note": "本期于北京时间12月14日上午核验整理，上期为12月13日；优先检查最近24小时，再回看近一周尚未收录的公开事件。今日新增包括央行公开市场操作，周末可核实更新主要来自12月12日的模型仓库与开发工具；其余为近一周补漏，均保留原始发布日期或明确事件日期，不以检索日改写新闻时间。同一事件已与往期去重，覆盖国内外模型产品、Agent、开源、研究、算力、公司人物、量化、宏观市场和监管。",
+    "gaps": [
+      "未全量覆盖X、微信公众号、付费媒体及所有代码仓库；无法核对原文的传闻、内测与融资消息未收录。",
+      "未确认中国11月金融统计的正式公开数据，也未编写实时行情或完整收盘综述；IEA 条目只依据公开概要，不涉及订阅报告正文。",
+      "部分 arXiv 近期列表条目的首次提交实际在8至9月，本期未将它们作为新论文；持续更新的模型卡与仓库以可核实的发布或提交事件日期标注。"
+    ]
+  },
+  "items": [
+    {
+      "id": "openai-math-twelve-manuscripts-20261212",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "OpenAI 数学仓库新增12份手稿，涉及超越数论、丢番图几何与扩展黎曼假设",
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "publisher": "OpenAI",
+      "publishedAt": null,
+      "eventAt": "2026-12-12",
+      "facts": "OpenAI 的公开更新记录列出12月12日新增的12份数学手稿，主题包括 Schanuel 猜想、奇数 ζ 值代数独立性、abc 猜想、Vojta 猜想以及 Dedekind ζ 函数的扩展黎曼假设。仓库将材料定位为模型生成的原始研究数据，说明其核验进度各不相同、并非全部经过 Lean 形式化；这些手稿中的论证主张尚不能据此写成已获确认的数学定理。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "eta0-27b-bf16-checkpoint-20261212",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "OpenMOSS 上传 ETA0-27B 完整 BF16 检查点与配套组件",
+      "url": "https://huggingface.co/OpenMOSS-Team/ETA0-27B",
+      "publisher": "OpenMOSS / 上海创智学院",
+      "publishedAt": null,
+      "eventAt": "2026-12-12",
+      "facts": "模型仓库12月12日的提交发布 ETA0-27B Step2279 的 BF16 权重、MTP、分词器和处理器，模型卡将其标为基于 Qwen3.8-27B 微调的具身 Agent，权重采用 Apache 2.0 许可。模型读取多相机画面与机器人状态，通过结构化工具调用交给 OpenETA 执行动作，再依据返回的观测检查结果并调整后续操作。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "github-copilot-decision-models-20261212",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "GitHub Copilot CLI 与 SDK 预览结构化决策模型",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "publisher": "GitHub",
+      "publishedAt": "2026-12-12",
+      "facts": "GitHub 向所有 Copilot 套餐开放决策模型公开预览，SDK 的 decisions.ask 可基于共享上下文一次提交最多32个是非、选择或评分问题，并返回结构化概率。首批模型为 gpt-6-luna-decisions 与 microsoft-decision-1-1，CLI 可通过 --decision 用于无交互流程，输出文字或 JSONL。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "cloudflare-clef2-workers-ai-20261211",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Cloudflare 在 Workers AI 上线 Clef 2 决策模型",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "publisher": "Cloudflare",
+      "publishedAt": "2026-12-11",
+      "facts": "Clef 2 以 Qwen4 混合专家架构为基础，开放 Apache 2.0 权重，并沿用 System One API 为分类、路由等任务输出决策概率。模型支持文字、JSON 及最多32张图片输入，Workers AI 按每百万输入 token 0.24美元计费，不另收输出 token 费用。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "cerebras-inkling2-small-preview-20261211",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "Cerebras 上线 Inkling 2 Small 限时预览",
+      "url": "https://www.cerebras.ai/blog/inkling-2",
+      "publisher": "Cerebras / Solar Rezaei",
+      "publishedAt": "2026-12-11",
+      "facts": "Cerebras Cloud 通过兼容 OpenAI 的 API 提供 Thinking Machines Lab 的 Inkling 2 Small，预览持续至次年1月13日；该多模态推理模型总参数为5,940亿，每次激活170亿参数。公告给出的价格为每百万输入 token 0.19美元、输出 token 1.50美元，并报告其平台上的最高生成速度可达每秒2,000 token，实际速度随负载和配置变化。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "zyphra-deepseek-mi300x-optimization-20261211",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "Zyphra 披露 DeepSeek-V4.1-Flash 在 MI300X 上的推理优化",
+      "url": "https://www.zyphra.com/our-work/optimizing-deepseek-v4.1-flash-on-amd-mi300x",
+      "publisher": "Zyphra",
+      "publishedAt": "2026-12-11",
+      "facts": "Zyphra 公布约50项内核、通信和自适应推测解码优化及4项正确性修复，目标模型为 DeepSeek-V4.1-Flash-1017。团队报告：在单节点8张 MI300X、128个并发会话的 SemiAnalysis AgentX 多轮编程轨迹上，保持4个 TP2 副本、CPU 缓存及路由条件相同，相比原版 vLLM 0.33.0rc1，p90 单用户生成速度从13.8升至56.7 token/秒，p90 首 token 时间从1.8秒降至0.7秒。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "huggingface-hf-s3ream-20261211",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "Hugging Face 开源 hf-s3ream，将 S3 数据直接迁入 Storage Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "publisher": "Hugging Face / Mathieu Morlon",
+      "publishedAt": "2026-12-11",
+      "facts": "hf-s3ream 提供命令行和网页入口，先估算迁移耗时与成本，再用并行 Hugging Face Jobs 将 S3 对象直接传入 Hugging Face Storage Buckets，无须经过本地电脑。工具利用 Xet 分块与去重，支持中断续传和目标端校验，面向大规模训练数据的跨云迁移。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "zyphra-zaya15-diffusion-20261210",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Zyphra 发布 ZAYA1.5-8B-Diffusion，将扩散起草与自回归校验合并",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "publisher": "Zyphra / Robert Washbourne、Rishi Iyer 等",
+      "publishedAt": "2026-12-10",
+      "facts": "ZAYA1.5-8B-Diffusion 在一次前向计算中用共享权重起草多个 token 并进行自回归校验，开放 Apache 2.0 权重和 vLLM 支持；其主体为88亿参数、激活13亿，另外包含约6.7亿参数的扩散起草头。Zyphra 在单张 B200、FP8、关闭前缀缓存、最多4,096个输出 token 的 Agent 与推理提示测试中报告，1至64并发时解码速度为相同权重自回归模式的1.7至2.1倍。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "sensenova-realita-code-weights-20261210",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "商汤 SenseNova-Realita 发布推理代码及 FP8、GGUF 权重",
+      "url": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "publisher": "商汤 / SenseNova",
+      "publishedAt": null,
+      "eventAt": "2026-12-10",
+      "facts": "SenseNova-Realita 的更新记录宣布开放推理代码与 FP8、GGUF 权重，支持根据图片和文字生成音视频、用音频驱动视频，以及结合参考声音与文字生成内容。模型每个视频块采用4步去噪，团队在 LightX2V FP8 的稳态离线测试中报告，4张 RTX 5090 可使544p视频超过每秒27帧，8张卡的768p视频超过每秒24帧。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "github-copilot-programmatic-tools-20261210",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "GitHub Copilot 预览程序化工具调用，让 JavaScript 编排多步操作",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "publisher": "GitHub",
+      "publishedAt": "2026-12-10",
+      "facts": "Copilot 的程序化工具调用面向所有套餐公开预览，覆盖 CLI、应用、VS Code 和 SDK，默认关闭；模型可通过 run_program 编写 JavaScript，将工具调用、循环及结果过滤组合执行。代码在受限的本地 JavaScript 环境中运行，文件、网络和 shell 访问仍须经已有工具，并继续受原有权限、钩子和沙箱约束。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "gemini-chrome-skills-update-20261210",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "Gemini in Chrome 扩展技能功能，支持参考文件与 SKILL.md 导入导出",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "publisher": "Google / Hafsah Ismail",
+      "publishedAt": "2026-12-10",
+      "facts": "Google 为 Chrome 中的 Gemini 技能加入参考文件、通过对话创建技能以及 SKILL.md 导入导出功能，并开始向支持地区和语言的桌面用户推出。Gemini 可根据当前网页与任务自动使用相关的已保存技能，用户也可逐项关闭自动应用。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "deepmind-alphafold-kinome-20261210",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "Google DeepMind 发布 AlphaFold Kinome 与逾1.5亿条激酶相关预测",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "publisher": "Google DeepMind / AlphaFold Kinome 团队",
+      "publishedAt": "2026-12-10",
+      "facts": "AlphaFold Kinome 基于 AlphaFold 3，结合包含辅因子的三维结构预测激酶与蛋白质磷酸化位点的关系。DeepMind 与 EMBL-EBI 发布覆盖人类及5种模式生物的逾1.5亿条预测和置信度分数，供非商业研究免费使用，并提供面向 Antigravity 的科学技能入口。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "pyrua-coder-embodied-agent-20261210",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "PyRUA-Coder 用 Python 动作与行内注释压缩具身 Agent 推理",
+      "url": "https://arxiv.org/abs/2612.17172",
+      "publisher": "Ruiyang Si、Guodong Lv、Jiayu Huang 等 / arXiv",
+      "publishedAt": "2026-12-10",
+      "facts": "PyRUA-Coder 1.0 将可执行 Python 动作与逐行注释结合，以残余上下文推理保留跨步骤信息，并通过蒸馏和强化学习训练27B具身 Agent。作者在5个仿真基准及双臂机器人任务上评估该方案，报告在仿真基准上其 token 使用量为同规模推理 Agent 的约1/18至1/45；训练仅使用仿真任务，实体机器人实验采用零样本迁移。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "aisi-frontier-best-practices-drafts-20261210",
+      "channel": "ai",
+      "category": "政策与监管",
+      "title": "英国 AISI 发布首批前沿 AI 技术最佳实践讨论稿",
+      "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "publisher": "英国 AI Security Institute",
+      "publishedAt": "2026-12-10",
+      "facts": "AISI 公布3份讨论稿，分别涉及高风险内部活动监测、AI 研发自动化的透明度，以及高风险开发中的风险文档。材料提出可检验的安全主张、独立证据检查，以及兼顾商业和安全限制的政府与公众透明度安排，当前状态为征求讨论的草案。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "latentworlds-seed-funding-20261209",
+      "channel": "ai",
+      "category": "公司与人物",
+      "title": "TU Delft 披露机器人数据公司 LatentWorlds 获3,100万美元种子融资",
+      "url": "https://www.tudelft.nl/en/2026/eemcs/building-the-data-infrastructure-for-a-new-era-of-physical-intelligence",
+      "publisher": "TU Delft / EEMCS",
+      "publishedAt": "2026-12-09",
+      "facts": "TU Delft 在对 Cristian Meo 与 Alejandro Daniel Noel 的采访中披露，两人创办的 LatentWorlds 获得由 Northzone 领投的3,100万美元种子融资。公司建设面向机器人数据的采集、存储、检索和标注平台，支持云端、客户自有存储及本地部署。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-universal-brain-release-20261209",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "Meta 发布 Universal Brain 代码及首批脑信号编码器检查点",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "publisher": "Meta / FAIR",
+      "publishedAt": null,
+      "eventAt": "2026-12-09",
+      "facts": "Meta 的 Universal Brain 仓库提供统一处理 EEG、MEG、iEEG、fMRI 和 fNIRS 的编码器，相关研究使用约11.3万小时脑信号数据训练。首批 v0.1 检查点覆盖 xtiny、tiny、small 和 base，使用研究数据中的部分数据集，large 版本仍待发布；代码采用 MIT 许可，权重采用 CC BY-NC 4.0 许可。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-muse-ember11-20261207",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Meta 发布 Muse Ember 1.1，面向高吞吐子 Agent 与多模态提取",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+      "publisher": "Meta",
+      "publishedAt": "2026-12-07",
+      "facts": "Muse Ember 1.1 通过 Meta API 与 Muse Code 提供文字、图片、音频和视频处理，产品定位包括大量子 Agent、工具调用与文档信息提取。公告列出的常规价格为每百万输入 token 0.07美元、输出 token 0.35美元、缓存输入 token 0.002美元，并说明不另加长上下文溢价。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "pbc-overnight-reverse-repo-20261214",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "央行开展3,190亿元隔夜逆回购，操作利率1.25%",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026121408532275763/index.html",
+      "publisher": "中国人民银行",
+      "publishedAt": "2026-12-14",
+      "facts": "中国人民银行12月14日以固定利率、数量招标方式开展3,190亿元隔夜逆回购操作，操作利率为1.25%。公告说明此次操作旨在保持银行体系流动性充裕，并全额满足一级交易商需求。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "pbc-central-economic-meeting-study-20261211",
+      "channel": "quant",
+      "category": "政策与监管",
+      "title": "央行会议部署贯彻中央经济工作会议精神，重申适度宽松货币政策",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121119092744949/index.html",
+      "publisher": "中国人民银行",
+      "publishedAt": "2026-12-11",
+      "facts": "潘功胜12月11日主持央行会议，提出继续实施适度宽松的货币政策，综合运用降准降息等工具保持流动性充裕，并保持人民币汇率在合理均衡水平上的基本稳定。会议同时部署强化科技创新、中小微企业和服务消费等领域的金融支持，以及完善资本市场支持工具与风险防范安排；公告公布的是政策部署，未宣布本次会议即日调整利率或准备金率。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "iea-december-oil-market-report-20261211",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "IEA 12月油市报告预计2026年需求下降，2027年回升",
+      "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+      "publisher": "国际能源署 IEA",
+      "publishedAt": "2026-12-11",
+      "facts": "IEA 公开概要预计，全球石油需求2026年减少日均270万桶，2027年回升220万桶至日均1.044亿桶，但仍低于2025年水平。报告记录11月全球石油供应环比减少日均230万桶至1.031亿桶，并将2027年供应预测下调日均130万桶至1.069亿桶。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "goodvision-calisa-business-combination-20261210",
+      "channel": "quant",
+      "category": "公司与人物",
+      "title": "GoodVision AI 与 Calisa 完成合并，纳斯达克公布证券代码变更安排",
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-931",
+      "publisher": "Nasdaq Trader",
+      "publishedAt": "2026-12-10",
+      "facts": "纳斯达克公告称 Calisa Acquisition Corp. 与 GoodVision AI 于12月10日完成业务合并，合并后公司名称为 Goodvision AI Holding Ltd。公告安排普通股代码自12月11日起由 ALIS 改为 GVAI，并暂停原权利证券 ALISR 和单位证券 ALISU 的交易。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "robust-stochastic-diffusion-markets-20261210",
+      "channel": "quant",
+      "category": "论文与研究",
+      "title": "新论文研究扩散市场模型不确定性下的稳健随机优化",
+      "url": "https://arxiv.org/abs/2612.16151",
+      "publisher": "Jaehyun Kim、Hoi Ying Wong / arXiv",
+      "publishedAt": "2026-12-10",
+      "facts": "论文在非支配的模型不确定性框架下研究扩散市场中的常规控制、奇异控制与最优停止，并允许路径依赖约束。作者在给定可聚合性等假设下建立最优策略和最坏情景概率律的鞍点结果，再将框架用于带短缺厌恶的消费与投资问题。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "managing-ai-risk-insurance-20261210",
+      "channel": "quant",
+      "category": "论文与研究",
+      "title": "保险研究以 Stackelberg 博弈刻画 AI 风险保障与企业运营选择",
+      "url": "https://arxiv.org/abs/2612.17089",
+      "publisher": "Ofelia Bonesini、Alessandro Doldi、Beatrice Ongarato / arXiv",
+      "publishedAt": "2026-12-10",
+      "facts": "论文用保险人与投保人的 Stackelberg 博弈研究 AI 风险，将双方的凸风险度量与企业运营决策纳入同一模型。作者给出均衡存在条件，并在具体模型和数值示例中求解保险覆盖程度与运营选择。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "optimal-stock-selling-prophet-drawdown-20261210",
+      "channel": "quant",
+      "category": "论文与研究",
+      "title": "最优停止论文研究违约风险下的股票卖出时机",
+      "url": "https://arxiv.org/abs/2612.16306",
+      "publisher": "Aleksandar Mijatović、Martijn R. Pistorius、Dante Mata / arXiv",
+      "publishedAt": "2026-12-10",
+      "facts": "论文将卖出目标设为最小化出售价格相对违约前最终最高价的损失，即文中所称的 prophet's drawdown。作者在常数违约强度、随机回收和对数价格服从无正跳 Lévy 过程的设定下推导最优停止策略，并给出利用波动率、漂移及跳跃测度参数计算的算法。",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "gmm-portfolio-risk-optimization-20261209",
+      "channel": "quant",
+      "category": "论文与研究",
+      "title": "高斯混合模型论文将组合风险计算转化为确定性优化",
+      "url": "https://arxiv.org/abs/2612.14586",
+      "publisher": "Zhaolin Hu、Jing Li、Shushang Zhu、Wenchu Zhang / arXiv",
+      "publishedAt": "2026-12-09",
+      "facts": "论文用高斯混合模型学习资产收益分布，利用矩、条件风险价值 CVaR 与熵风险度量的解析结构，将部分风险计量和组合优化问题转化为确定性问题。作者进一步讨论高斯核密度输入与二范数正则化的联系，以及与机会约束近似的关系，并用数值实验检验方法。",
+      "checkedAt": "2026-12-14"
+    }
+  ]
+}
