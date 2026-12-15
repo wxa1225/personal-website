@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-15",
+  "title": "12月15日前沿简报",
+  "summary": "OpenAI 发布桌面助手 Skydive，DeepSeek 更新 V4.1-Flash 与 Harness，MiniMax 上线 M4 Highspeed；程序化推理、天气模型、软件供应链和算力合同同步更新。中国11月金融与房价数据、消费税改革、日加宏观数据、Oracle 财报及量化研究一并收录。",
+  "checkedAt": "2026-12-15",
+  "coverage": {
+    "start": "2026-12-08",
+    "end": "2026-12-15",
+    "note": "本期于北京时间12月15日上午核验，上期为12月14日；优先收录其后约24小时内的公开事件，回看12月8日以来尚未收录的材料。覆盖国内外模型产品、Agent、开源、论文、基础设施、公司人物、量化、宏观市场与监管；论文使用首次提交日期，持续更新的停用时间表单列明确生效日期，不把核验日当作发布日期。同一事件已与往期去重，观点文章注明作者，预测、计划和厂商实验保留原文条件。",
+    "gaps": [
+      "本轮读到了 MiniMax 的公开 X 发布原帖、时间戳及部分可见回复，未读取视频或全部回复；没有全量覆盖 X、微信公众号、付费媒体与所有代码仓库，无法核对原文的传闻未收录。",
+      "截至北京时间10:00所读国家统计局发布目录，已核验11月70城房价，尚未取得11月国民经济运行公告正文；本期也未编写实时行情或完整收盘综述。",
+      "arXiv 近期列表中的旧论文未按列表出现日重报；API 停用条目依据官方时间表，未调用付费接口测试实际切换时刻。"
+    ]
+  },
+  "items": [
+    {
+      "id": "openai-skydive-desktop-20261214",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "OpenAI 发布 Skydive，以持续屏幕视频和语音操作桌面",
+      "url": "https://openai.com/index/meet-skydive/",
+      "publisher": "OpenAI",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "Skydive 是可通过文字或语音指挥的 macOS 桌面助手，持续读取屏幕视频，允许用户在执行中打断或调整任务。OpenAI 开始向欧洲经济区、英国和瑞士以外的 Pro 用户，以及全球 Business Premium 用户推出该产品。公司称，在采用相同 GPT-6.1 Terra 模型的 OSWorld 2.1 比较中，其任务准确率与现有 ChatGPT computer use 的 Fast 模式相近，平均任务耗时由约11分钟降至约2分钟。"
+    },
+    {
+      "id": "deepseek-v41-flash-1214-20261214",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "DeepSeek 上线 V4.1-Flash-1214，增加并行工具调用与计算机操作能力",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "publisher": "DeepSeek",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "DeepSeek 宣布 V4.1-Flash-1214 已上线网页、App 和 API，deepseek-flash 切换至该版本，调用方式与价格保持不变。官方说明该模型由 NVIDIA GPU 与昇腾950DT联合训练，并通过并行工具调用减少等待时间，支持在 Harness 提供的权限和工具环境中执行长程计算机操作。"
+    },
+    {
+      "id": "minimax-m4-highspeed-20261214",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "MiniMax 推出 M4 Highspeed，并公布 API 价格",
+      "url": "https://x.com/MiniMax_AI/status/2132492682094133596",
+      "publisher": "MiniMax",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "MiniMax 在官方原帖宣布 M4 Highspeed 上线，称其保持 M4 的智能水平，并将输出生成速度提高至原来的2至3倍。原帖公布 API 每百万输入 token 1.60美元、每百万输出 token 6.20美元；速度数字是厂商的输出速率主张，原帖未列出具体硬件与并发配置。"
+    },
+    {
+      "id": "deepseek-harness-030rc2-20261214",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "DeepSeek Harness 0.3.0-rc.2 接入内置 Computer Use 插件",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2",
+      "publisher": "DeepSeek / GitHub",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "这一预发布版本增加内置 Computer Use 插件的启用配置和官方 cua-mcp 配置档，并为 npm 分发的计算机操作辅助程序增加签名。发行说明同时列出旧版 agents 配置引发的启动问题及会话展开问题修复。"
+    },
+    {
+      "id": "ibm-programmatic-inference-20261214",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "IBM 提出程序化推理，把请求编译为带检查与重试的 Python 程序",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "publisher": "IBM Research / Hugging Face",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "ProgInf 使用带 LoRA 适配器的生成器，把每个请求编译为包含模型调用、检查和局部重试预算的 Python／Mellea 程序，再由不带该适配器的 Granite 4.1 执行器运行。IBM 在七项指令遵循基准上报告，相比对应模型直接作答，3B 和8B配置平均分别提高4.7和5.3个百分点。团队已提供托管演示，适配器与工具包仍列为后续发布内容。"
+    },
+    {
+      "id": "weathernext2-transformers-20261214",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "WeatherNext 2 接入 Transformers，提供 PyTorch 权重与微调路径",
+      "url": "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers",
+      "publisher": "Hugging Face / Emma Scharfmann、Kashif Rasul",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "Hugging Face 宣布将 Google DeepMind 的 WeatherNext 2 接入 Transformers，并提供由 JAX 转换而来的 PyTorch 检查点，使该库首次支持天气预测模型。实现支持0.25度全球网格上的单次或集合预报，也展示了通过 PEFT／LoRA 为新气象变量微调的流程。"
+    },
+    {
+      "id": "github-package-firewall-pypi-20261214",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "GitHub Package Firewall 将供应链检查扩展至 PyPI 包",
+      "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+      "publisher": "GitHub",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "企业可让 Python 包安装请求经过 Package Firewall 端点，在安装前按恶意软件、漏洞严重程度、包发布时长和证明信息降级等规则检查。PyPI 支持面向 GitHub Enterprise Cloud 公开预览，包括采用数据驻留的企业，预览期间免费。"
+    },
+    {
+      "id": "npm-bypass-2fa-retirement-20261214",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "npm 计划于2027年2月底停止使用绕过双因素认证的令牌直接发布",
+      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+      "publisher": "GitHub / npm",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "npm 宣布，自2027年2月28日起，设置 bypass 2FA 的细粒度令牌将不能直接发布软件包，相关令牌会自动到期。官方列出的迁移路径包括可信发布，以及先暂存、再经双因素认证批准的发布流程；要求双因素认证的直接发布方式继续保留。"
+    },
+    {
+      "id": "github-desktop4-authorship-20261210",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "GitHub Desktop 4.0 按账户管理提交身份，并加入 Copilot 提交辅助",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "publisher": "GitHub",
+      "publishedAt": "2026-12-10",
+      "checkedAt": "2026-12-15",
+      "facts": "GitHub Desktop 4.0 可以按账户设置提交姓名和邮箱，并为仓库采用相应身份；只有用户选择同步时，才会修改其他 Git 工具使用的配置。Copilot 提交辅助可选择变更、规划拆分并创建带提交说明的独立提交，面向所有 Copilot 方案提供。"
+    },
+    {
+      "id": "github-copilot-office-canvas-20261209",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "GitHub Copilot 应用公开预览 Word、Excel 和 PowerPoint 编辑画布",
+      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+      "publisher": "GitHub",
+      "publishedAt": "2026-12-09",
+      "checkedAt": "2026-12-15",
+      "facts": "GitHub Copilot 应用开始公开预览 Office 文件画布，可打开 OneDrive 或 SharePoint 中的 Word、Excel 和 PowerPoint 文件，并支持手动编辑与实时协作。让 Copilot 创建或修改这些文件需要 Microsoft 365 Copilot 许可证，文件访问继续遵循 Microsoft 365 权限，新建文件保存在 OneDrive。"
+    },
+    {
+      "id": "openai-finetuning-cutoff-20261215",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "OpenAI 官方时间表将12月15日列为自助微调 API 关闭日",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "publisher": "OpenAI",
+      "publishedAt": null,
+      "eventAt": "2026-12-15",
+      "checkedAt": "2026-12-15",
+      "facts": "OpenAI 的停用说明将自助微调关闭日期从2027年1月6日提前至2026年12月15日，届时停止接收新任务并移除控制台微调页，任务状态、历史、事件和检查点等相关 API 也将关闭。已有微调模型仍可通过 Chat Completions 和 Responses API 推理，直至其基础模型停用。"
+    },
+    {
+      "id": "google-argon-lyria-retirement-20261215",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Google 将 Argon 请求转至 Carbon，并按计划停用 Lyria RealTime",
+      "url": "https://aistudio.google.com/docs/deprecations",
+      "publisher": "Google AI Studio",
+      "publishedAt": null,
+      "eventAt": "2026-12-15",
+      "checkedAt": "2026-12-15",
+      "facts": "按官方时间表，自12月15日起，Gemini 4 Argon 不再出现在 AI Studio 的模型选择中，API 请求自动转至 Gemini 4 Carbon，并按 Carbon 价格计费。同日列为 lyria-realtime-exp 及 Live Music API 的停用日：实时音乐请求不会自动转向其他模型，官方提供的替代选项仅用于非实时音乐生成。"
+    },
+    {
+      "id": "google-gemini4-cache-pricing-20261211",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "Google 预告 Gemini 4 缓存写入费与保留时间调整",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "publisher": "Google AI Studio",
+      "publishedAt": "2026-12-11",
+      "checkedAt": "2026-12-15",
+      "facts": "Google 在12月11日更新日志中宣布，自2027年1月12日起，所有 Gemini 4 模型的缓存写入按所在服务层基础输入价格的1.25倍收费。新规则同时提供默认至少5分钟的缓存保留时间，命中缓存的读取价格为基础输入价格的0.05倍。"
+    },
+    {
+      "id": "cloudflare-ai-capacity-agreement-20261214",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "Cloudflare 与未具名美国 AI 公司签署超过86亿美元协议",
+      "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+      "publisher": "Cloudflare",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "Cloudflare 披露一项七年协议，包括79亿美元 CPU 基础设施合同和超过7.5亿美元云服务池承诺，客户仅被描述为一家美国领先 AI 公司。公司预计在2027财年第二季度末交付约45%的初始容量，并在该财年末完成全部初始容量部署。"
+    },
+    {
+      "id": "aws-singapore-100mw-mou-20261214",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "AWS 与新加坡经济发展局就拟新增100兆瓦数据中心容量签署备忘录",
+      "url": "https://press.aboutamazon.com/aws/2026/12/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+      "publisher": "Amazon Web Services",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "AWS 与新加坡经济发展局签署谅解备忘录，讨论向 AWS 分配100兆瓦新增数据中心容量，以支持当地及区域的云计算和 AI 需求。容量分配条款仍在敲定，双方还将探索企业 AI 采用和人才培养合作。"
+    },
+    {
+      "id": "openai-human-understanding-20261214",
+      "channel": "ai",
+      "category": "公司与人物",
+      "title": "OpenAI 说明 AI 研究的人类审核安排，并将 RSI 团队更名",
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "publisher": "OpenAI / Kai Chen",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "OpenAI 对齐负责人 Kai Chen 表示，公司不会在缺少人类理解和审核的条件下推进完全递归自我改进，并要求重大训练前由人类负责人提交研究进展及安全论证。文章披露 RSI 团队更名为 Research Intelligence，并介绍提升研究过程可读性、监督和监测能力的工作。"
+    },
+    {
+      "id": "dean-ball-ai-insurance-proposal-20261214",
+      "channel": "ai",
+      "category": "政策与监管",
+      "title": "Dean Ball 提出以保险承保约束前沿 AI 的内部部署",
+      "url": "https://openai.com/index/is-insurance-the-answer/",
+      "publisher": "Dean Ball / OpenAI",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "Dean Ball 在署名文章中提出，为企业内部使用前沿 Agent 建立强制保险和独立技术承保机制，让风险定价参与约束系统推进速度；文章注明这些是作者个人观点。作者同时表示，这类保险产品目前尚不存在，灾难性滥用、劳动和民主治理等问题还需其他制度安排。"
+    },
+    {
+      "id": "us-senators-chip-export-letter-20261214",
+      "channel": "ai",
+      "category": "政策与监管",
+      "title": "四名美国参议员致函商务部，要求收紧先进芯片对华出口审查",
+      "url": "https://www.banking.senate.gov/wp-content/uploads/2026/12/2026.12.14-Letter-to-Commerce-re-Export-Control-Actions.pdf",
+      "publisher": "Elizabeth Warren、John Kennedy、Jim Banks、Andy Kim / 美国参议院",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "四名参议员在商务部长12月17日作证前发出联署信，要求撤销或暂停部分面向中国及东南亚中间商的 NVIDIA 先进芯片出口许可。信中还要求扩大实体清单和最终用户核查；这些内容是议员向商务部提出的行动请求。"
+    },
+    {
+      "id": "harnesskg-evolving-memory-20261211",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "HarnessKG 通过演化外部知识图谱调整固定模型的执行环境",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "publisher": "João Viterbo Vieira、José P. Carvalho、A. Pedro Aguiar / arXiv",
+      "publishedAt": "2026-12-11",
+      "checkedAt": "2026-12-15",
+      "facts": "HarnessKG 将 Agent 的外部记忆表示为超图，在固定执行模型的条件下，用验证集轨迹生成、重组和评估候选记忆结构。研究在医学、化学和法律任务中测试选定后冻结的图谱，并报告其对测试集表现及迁移到另一模型的帮助。"
+    },
+    {
+      "id": "flag-or-proceed-reporting-20261211",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "Flag or Proceed 实验比较 Agent 面对可疑任务时的报告渠道",
+      "url": "https://arxiv.org/abs/2612.18640",
+      "publisher": "Kieron Kretschmar、Thilo Hagendorff / arXiv",
+      "publishedAt": "2026-12-11",
+      "checkedAt": "2026-12-15",
+      "facts": "研究在两种编程环境中测试15个模型，比较没有报告渠道、留言板、电子邮件和专用报告工具等设置。作者报告，从无渠道改为专用工具后，模型不联系相关人员而完成任务的比例由57%降至25%；在任务无法合法完成或本身违法的情形中，这一比例由21%降至8%。"
+    },
+    {
+      "id": "defender-swarms-cyberrange-20261211",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "网络靶场研究测试防御 Agent 群对抗攻击 Agent 群",
+      "url": "https://arxiv.org/abs/2612.18956",
+      "publisher": "Reworr、Sree Sharvesh、Sid Black、Asa Cooper Stickland / arXiv",
+      "publishedAt": "2026-12-11",
+      "checkedAt": "2026-12-15",
+      "facts": "研究在网络靶场内根据告警部署防御 Agent 群，与攻击 Agent 群争夺受测主机的控制权。在攻防使用相同模型、且防御方拥有管理员权限的配置中，作者报告各机器被攻击者控制的平均时间占比由45%降至4%，服务停机时间略有增加。"
+    },
+    {
+      "id": "pbc-november-financial-statistics-20261214",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "央行公布11月金融数据：M2同比增长7.1%，社融存量增长7%",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121415432414320/index.html",
+      "publisher": "中国人民银行",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "11月末，社会融资规模存量为470.67万亿元，同比增长7%；M2余额为361.04万亿元，同比增长7.1%，M1同比增长4.2%。前11个月社会融资规模增量为30.21万亿元，比上年同期少3.18万亿元。同期人民币贷款增加11.64万亿元，其中住户贷款减少1.8万亿元，企事业单位贷款增加12.8万亿元。"
+    },
+    {
+      "id": "pbc-overnight-repo-20261215",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "央行开展1815亿元隔夜逆回购，操作利率1.25%",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026121508492533413/index.html",
+      "publisher": "中国人民银行",
+      "publishedAt": "2026-12-15",
+      "checkedAt": "2026-12-15",
+      "facts": "中国人民银行12月15日以固定利率、数量招标方式开展1815亿元隔夜逆回购，操作利率为1.25%。公告列出的投标量与中标量均为1815亿元，满足全部一级交易商需求。"
+    },
+    {
+      "id": "nbs-november-housing-prices-20261215",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "国家统计局公布11月70城房价，北上广深新房与二手房走势分化",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966077.html",
+      "publisher": "国家统计局",
+      "publishedAt": "2026-12-15",
+      "checkedAt": "2026-12-15",
+      "facts": "国家统计局发布11月70个大中城市商品住宅销售价格数据，北京、上海、广州、深圳的新建商品住宅价格环比分别为下降0.2%、上涨0.4%、上涨0.1%和上涨0.3%。四城二手住宅价格环比分别为下降0.4%、上涨0.3%、下降0.2%和下降0.3%。"
+    },
+    {
+      "id": "china-consumption-tax-reform-20261214",
+      "channel": "quant",
+      "category": "政策与监管",
+      "title": "财政部公布消费税征收环节调整，部分品类转至零售环节",
+      "url": "https://szs.mof.gov.cn/zhengcejiedu/202612/t20261214_4006482.htm",
+      "publisher": "财政部",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "财政部说明，自2027年1月1日起，将小汽车、摩托车、游艇和其他贵重首饰及珠宝玉石的消费税征收环节，从生产或进口环节调整至零售环节。烟花、爆竹改为生产和批发两个环节征收，部分品类另设库存衔接安排。改革涉及的消费税收入暂继续归属中央，尚未在此次调整中直接划给地方。"
+    },
+    {
+      "id": "canada-cpi-november-20261214",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "加拿大11月CPI同比涨幅降至2.4%",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+      "publisher": "加拿大统计局",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "加拿大11月CPI同比上涨2.4%，低于10月的3.1%；未经季调的环比下降0.6%，季调后环比下降0.3%。汽油价格同比涨幅从30.9%放缓至11.1%，剔除汽油后的CPI同比涨幅从2.2%降至2.0%。"
+    },
+    {
+      "id": "boj-tankan-december-20261214",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "日本央行12月短观：大型制造业景气判断指数升至27",
+      "url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm",
+      "publisher": "日本银行",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "日本央行12月短观显示，大型制造业企业景气判断指数由24升至27，大型非制造业由35升至36，指数为认为经营状况良好的企业占比减去认为不佳的占比。受访企业对2027年3月的对应预测分别为23和31；本轮调查期为11月10日至12月11日。"
+    },
+    {
+      "id": "oracle-fy27-q2-earnings-20261214",
+      "channel": "quant",
+      "category": "公司与人物",
+      "title": "Oracle 第二财季云基础设施收入100亿美元，自由现金流为负244亿美元",
+      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+      "publisher": "Oracle",
+      "publishedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
+      "facts": "Oracle 披露2027财年第二季度收入221亿美元，按美元计同比增长38%，其中云基础设施收入100亿美元，同比增长146%。季度经营现金流为64亿美元，自由现金流为负244亿美元。公司重申全年资本开支预计为900亿至950亿美元。"
+    },
+    {
+      "id": "llm-expected-stock-returns-20261211",
+      "channel": "quant",
+      "category": "论文与研究",
+      "title": "研究用语言模型文本表征分析股票预期收益",
+      "url": "https://arxiv.org/abs/2612.17923",
+      "publisher": "Yifei Chen、Bryan Kelly、Dacheng Xiu / arXiv",
+      "publishedAt": "2026-12-11",
+      "checkedAt": "2026-12-15",
+      "facts": "论文比较现成的上下文嵌入与依据预设经济属性构建的可解释表征，研究新闻和财报文字中的美国股票收益信号。作者报告，现金流与预期修正等属性和次日收益相关，文本中的财报意外信息在控制数值意外后仍有预测作用，并另行测试模型知识截止日之后的样本。"
+    },
+    {
+      "id": "market-making-information-value-20261211",
+      "channel": "quant",
+      "category": "论文与研究",
+      "title": "做市理论论文研究为何买入价格信号有时反而不划算",
+      "url": "https://arxiv.org/abs/2612.18365",
+      "publisher": "Álvaro Cartea、Adrien Mathieu、Leandro Sánchez-Betancourt / arXiv",
+      "publishedAt": "2026-12-11",
+      "checkedAt": "2026-12-15",
+      "facts": "论文建立含知情交易者、价格敏感的非知情交易者及单一做市商的理论模型，研究库存报价与逆向选择。模型中，做市商购买信号后调整报价，也会向交易者泄露该信号，某些参数下新增信息的净价值为负，使做市商选择不购买。"
+    },
+    {
+      "id": "aspect-finbert-fomc-20261211",
+      "channel": "quant",
+      "category": "论文与研究",
+      "title": "新 FinBERT 模型按增长、就业与通胀识别 FOMC 文本语气",
+      "url": "https://arxiv.org/abs/2612.18072",
+      "publisher": "Wonseong Kim / arXiv",
+      "publishedAt": "2026-12-11",
+      "checkedAt": "2026-12-15",
+      "facts": "研究把句子与增长、就业或通胀等分析维度联合输入 FinBERT，用于识别 FOMC 文本在不同经济维度上的语气。数据包含10500条标注、9581个不同句子，其中1405条为人工标注、9095条由语言模型零样本生成；作者按句子分组划分留出集，并发布模型、标注工作簿和评估材料。"
+    },
+    {
+      "id": "swingstate-forecasting-agents-20261210",
+      "channel": "quant",
+      "category": "论文与研究",
+      "title": "SwingState 比较七个模型对506场美国中期选举的预测",
+      "url": "https://arxiv.org/abs/2612.17741",
+      "publisher": "William Watson、Nicole Cho、Chip Huyen、Brian Jabarian、Niloofar Mireshghallah / arXiv",
+      "publishedAt": "2026-12-10",
+      "checkedAt": "2026-12-15",
+      "facts": "研究在五周内记录七个模型对506场美国中期选举的预测，以及搜索记录和预测市场报价，发布121236条预测与23465条搜索记录。作者报告，在该评估中 Polymarket 价格的平均 Brier 损失低于每个受测 Agent，即使 Agent 能看到这些市场价格。"
+    }
+  ]
+}

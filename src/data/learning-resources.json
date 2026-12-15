@@ -1722,5 +1722,79 @@
     "why": "论文把收益分布建模与风险优化连接起来，可用于研究分布假设如何影响组合目标和求解形式。",
     "readFocus": "核对混合分量的估计方式以及 CVaR、熵风险度量的解析条件，再阅读核密度与正则化的对应关系；将数值求解结果与样本外风险校准分开，不把模型内优化效果当作交易收益。",
     "track": "frontier"
+  },
+  {
+    "id": "ibm-programmatic-inference-2026",
+    "title": "Programmatic Inference：将模型推理编译为可执行程序",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "publisher": "IBM Research / Hugging Face",
+    "kind": "blog",
+    "publishedAt": "2026-12-14",
+    "checkedAt": "2026-12-15",
+    "conceptIds": [
+      "A0",
+      "A2",
+      "E1",
+      "E3"
+    ],
+    "level": "拓展",
+    "why": "工程文章把模型调用、输出检查和局部修复编码为显式程序，可用于分析推理时控制流与评估的关系。",
+    "readFocus": "分别追踪生成器适配器和固定执行器的作用，检查程序生成的断言是否得到独立正确性验证；对照七项基准的任务预算、重试和温度设置，区分 token 使用量、任务准确率与端到端延迟。",
+    "track": "frontier"
+  },
+  {
+    "id": "harnesskg-hypergraph-memory-2026",
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "url": "https://arxiv.org/abs/2612.19018",
+    "publisher": "João Viterbo Vieira、José P. Carvalho、A. Pedro Aguiar / arXiv",
+    "kind": "preprint",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-15",
+    "conceptIds": [
+      "C1",
+      "C2",
+      "C3",
+      "E3"
+    ],
+    "level": "拓展",
+    "why": "论文将外部记忆的结构和内容作为搜索对象，为区分模型权重能力与执行环境收益提供实验案例。",
+    "readFocus": "沿训练、验证、冻结图谱和测试四个阶段检查信息边界，核对候选搜索预算与检索基线；再看图谱原样迁移到另一冻结模型的结果，区分可复用知识与对单一验证集的适配。",
+    "track": "frontier"
+  },
+  {
+    "id": "flag-or-proceed-escalation-routes-2026",
+    "title": "Flag or Proceed — Investigating When AI Agents Reach Out to Humans",
+    "url": "https://arxiv.org/abs/2612.18640",
+    "publisher": "Kieron Kretschmar、Thilo Hagendorff / arXiv",
+    "kind": "preprint",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-15",
+    "conceptIds": [
+      "A2",
+      "P2",
+      "E1"
+    ],
+    "level": "拓展",
+    "why": "研究通过改变报告渠道观察 Agent 行为，为人工接管入口和工具设计提供可检验的对照。",
+    "readFocus": "区分任务含糊、无法合法完成和违法情形，分别检查联系操作者与联系外部机构的任务设定；阅读模型判分、误报和渠道显著性控制，避免把联系次数直接等同于安全性。",
+    "track": "frontier"
+  },
+  {
+    "id": "llm-expected-stock-returns-2026",
+    "title": "Expected Returns and Large Language Models",
+    "url": "https://arxiv.org/abs/2612.17923",
+    "publisher": "Yifei Chen、Bryan Kelly、Dacheng Xiu / arXiv",
+    "kind": "preprint",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-15",
+    "conceptIds": [
+      "Q1",
+      "Q2",
+      "Q5"
+    ],
+    "level": "拓展",
+    "why": "论文把通用文本嵌入与经济属性表征并列测试，可用于理解语言模型金融信号的构造和归因。",
+    "readFocus": "分别检查新闻与财报样本的时间戳、收益窗口、交易成本和数值意外控制；重点读知识截止日之后的样本与匿名化测试，区分模型记忆、公开文本信号和可实现收益。",
+    "track": "frontier"
   }
 ]
