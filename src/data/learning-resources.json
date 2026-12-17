@@ -1796,5 +1796,78 @@
     "why": "论文把通用文本嵌入与经济属性表征并列测试，可用于理解语言模型金融信号的构造和归因。",
     "readFocus": "分别检查新闻与财报样本的时间戳、收益窗口、交易成本和数值意外控制；重点读知识截止日之后的样本与匿名化测试，区分模型记忆、公开文本信号和可实现收益。",
     "track": "frontier"
+  },
+  {
+    "id": "tokenizers-v1-engineering-2026",
+    "title": "tokenizers v1.0.0：分词实现优化与兼容性调查",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "publisher": "Hugging Face / Simon Brandeis 等",
+    "kind": "blog",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-17",
+    "conceptIds": [
+      "M4",
+      "B1",
+      "E3"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "工程长文把分词速度、内存布局和输出兼容性放在同一版本迁移中讨论。",
+    "readFocus": "从SIMD预分词、完美哈希词表、缓存和BPE合并读起；对照单线程吞吐实验与分词ID一致性调查，检查Unicode变更、缺失功能和硬件条件，分别理解性能提升与行为变化。"
+  },
+  {
+    "id": "jiwawa-tensor-compression-2026",
+    "title": "Jiwawa1.2-3B：张量网络压缩与分阶段数学后训练",
+    "url": "https://itp.cas.cn/xw/zhxw/202612/t20261214_8325110.html",
+    "publisher": "中国科学院理论物理研究所 / 张潘",
+    "kind": "blog",
+    "publishedAt": "2026-12-14",
+    "checkedAt": "2026-12-17",
+    "conceptIds": [
+      "M2",
+      "L2",
+      "I1",
+      "E3"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "国内团队公开了模型压缩、中间检查点和后训练数据，可作为研究结构压缩与恢复训练相互作用的案例。",
+    "readFocus": "沿18层FFN压缩、逐层KL蒸馏和后续训练阶段检查各自贡献；区分参数下降、实际硬件速度及数学题准确率，关注avg@10、工具使用、256K上下文与训练数据重叠条件。"
+  },
+  {
+    "id": "molmoweb2-live-web-rl-2026",
+    "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.27067",
+    "publisher": "Peter Sushko、Guang Yang 等 / arXiv",
+    "kind": "preprint",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-17",
+    "conceptIds": [
+      "A1",
+      "L2",
+      "I2",
+      "E2"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "论文将轨迹数据、两阶段监督微调、异步强化学习与评审器选择逐项展开，提供网页Agent训练的公开案例。",
+    "readFocus": "读第2至5节及附录C，检查异步轨迹过期规则、独立评审器和奖励利用现象；比较相同预算下重复循环、恢复行为和任务成功率，不把训练奖励上升等同于网页任务完成。"
+  },
+  {
+    "id": "signal-allocation-geometry-2026",
+    "title": "On the Geometry of Signal-Driven Allocations: Between Mean-Variance and Isotropy",
+    "url": "https://arxiv.org/abs/2612.26674",
+    "publisher": "Louis Jeannerod、Maxime Lapides、Florent Segonne / arXiv",
+    "kind": "preprint",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-17",
+    "conceptIds": [
+      "Q2",
+      "Q3"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "理论论文用统一坐标比较信号驱动组合，使风险分散方式和可预测性假设可以直接对照。",
+    "readFocus": "先读第2节的白化变换与弱可预测性近似，再对照第3节的配置与算例；区分已知总体协方差下的结果、有限样本估计误差和市场状态变化，不把模型内最优解当作样本外优势。"
   }
 ]
