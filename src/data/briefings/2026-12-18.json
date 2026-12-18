@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-18",
+  "title": "12月18日前沿简报",
+  "summary": "Mistral 5 开放权重预览，火山引擎与 Meta 更新视频和世界模型，Claude 扩展语音及办公工具；Hydra、宇树数据集、Raven 与科学 Agent 研究同步收录。欧洲央行加息、英国央行维持利率，美光扩产与财报、美国就业住房数据，以及两项量化研究构成本期财经动态。",
+  "checkedAt": "2026-12-18",
+  "coverage": {
+    "start": "2026-12-11",
+    "end": "2026-12-18",
+    "note": "本期于北京时间12月18日核验，上期为12月17日。优先检查最近24小时，并在近一周内补收此前未报道的12月15日至16日事件；不将搜索列表更新日当作论文首发日。覆盖全部九个主题分类，同一 FORCE 发布与经济指数配套发布分别合并；厂商结果、统计观测期、财季、修订及未生效的政策请求保留原有口径。",
+    "gaps": [
+      "已检查国内外公司、作者、监管机构与统计部门的公开页面、开发更新日志及论文；未全量读取 X、微信公众号、付费媒体与所有代码仓库，不提供实时行情或完整收盘综述。",
+      "火山引擎相关微信公众号原文未取得正文，浏览器访问被站点安全策略阻止，未绕过；采用已读取的新华网大会现场报道，只收录该报道明确支持的产品事实，没有据搜索摘要补写技术指标。",
+      "Perplexity 公告页未取得正文，使用可完整读取的官方模型卡与技术报告，事件日由官方研究目录核对。日本 CPI 最新目录未取得当期统计正文，国内宏观已发事件不重复收录；未确认的新数字不写入。"
+    ]
+  },
+  "items": [
+    {
+      "id": "mistral-5-preview-20261217",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Mistral 5 Nano 与 Flash 开放权重预览，采用新的附条件许可",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "publisher": "Mistral AI",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "Mistral 发布与 NVIDIA 合作预训练的 Mistral 5 Nano、Flash 预览版，分别约有950亿与4,220亿总参数、70亿与240亿激活参数，并提供下载、API 和付费 Mistral Vibe 接入。权重采用 Mistral Ecosystem Open-Weight 5 许可，对部分大型企业及托管服务商设有商业使用条件；API 每百万输入／输出 token 定价分别为0.105／0.30美元和0.21／0.60美元。"
+    },
+    {
+      "id": "claude-voice-quick-write-20261217",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Claude 推出桌面 Quick Write，扩大语音输入和实时翻译",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "publisher": "Anthropic",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "Quick Write 测试版让用户通过快捷键在电脑应用的光标位置听写或生成文字，首批面向 Free、Pro、Max 和 Ultra 桌面用户。Claude 听写语言由23种扩大至60种，语音对话由15种扩大至50种；iPhone 与 Android 的 Pro、Max、Ultra 用户还可使用双人实时口译，付费语音对话可发起文档、幻灯片和表格任务。"
+    },
+    {
+      "id": "volcengine-force-winter-20261216",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "火山引擎发布 Seedance 2.6、世界模型与企业 Agent 服务",
+      "url": "https://www3.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html",
+      "publisher": "新华网 / 火山引擎 FORCE 大会",
+      "publishedAt": "2026-12-16",
+      "checkedAt": "2026-12-18",
+      "facts": "据新华网对12月16日 FORCE 大会的报道，火山引擎发布 Seedance 2.6，称其 API 将于近期上线，同时推出能从图片构建可交互场景的 SeedWorld 1.0 Preview 和 Seed3D 3.0。企业产品包括统一托管 Agent API 的 Managed Agents、提供知识整合与管理能力的 veKnow，以及开放使用的豆包工作台。"
+    },
+    {
+      "id": "meta-muse-2-20261216",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Meta 推出 Muse Image 2 与 Muse Video 2，支持更长视频与参考素材",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "publisher": "Meta",
+      "publishedAt": "2026-12-16",
+      "checkedAt": "2026-12-18",
+      "facts": "Meta 发布 Muse Image 2 和 Muse Video 2，增加图像编辑、参考素材和视频创作能力。Muse Video 2 可生成最长30秒、带同步声音的单段视频，并通过多场景生成和拼接形成更长故事；扩展片段时可延续动作、光照与声音，图像和视频参考用于保持角色与风格一致。"
+    },
+    {
+      "id": "embeddinggemma-biomed-20261217",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Google 发布 EmbeddingGemma Biomed，将医学图像、文本与单细胞数据映射到同一空间",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "publisher": "Google DeepMind / Pranav Palleti、Shanfeng Zhang",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "EmbeddingGemma Biomed 将医学图像、临床文本和单细胞基因表达映射到共享的768维向量空间，用于跨模态检索等开发任务，并支持本地离线运行。Google 提供2.7亿参数文本版本及4.4亿参数图文版本，文本上下文最长8,192 token，权重按 HAI-DEF 条款发布。"
+    },
+    {
+      "id": "gemini-decision-2-20261215",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Gemini Decision 2 提供多模态概率判分，支持256K上下文",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "publisher": "Google DeepMind / Felix Yu、Sarah McCarthy",
+      "publishedAt": "2026-12-15",
+      "checkedAt": "2026-12-18",
+      "facts": "Gemini Decision 2 对文本、图像、音频、视频或 PDF 与预先给定的问题进行一次性概率判分，支持是非、多选和评分量表，以及最长256K token 的共享输入。模型已进入 Google AI Studio，并在 Gemini for business 提供公开预览；价格为每百万输入 token 0.10美元，不收输出 token 费用。"
+    },
+    {
+      "id": "raven-1-trajectory-evaluator-20261216",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "LangChain 发布 Raven 1，以完整 Agent 轨迹回答评估问题并定位证据",
+      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+      "publisher": "LangChain / Ankush Gola、Eugene Yurtsev、Nick Hollon",
+      "publishedAt": "2026-12-16",
+      "checkedAt": "2026-12-18",
+      "facts": "Raven 1 面向长 Agent 执行轨迹，可针对同一轨迹回答多个评估问题，并返回相关消息和工具调用作为证据。服务进入 LangSmith Online Evaluators，也可通过 OpenRouter 和 System One API 使用；LangSmith 中的免费使用期截至12月31日。"
+    },
+    {
+      "id": "copilot-dotfiles-cloud-20261217",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "GitHub Copilot 支持用 dotfiles 同步云端 Agent 定制",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "publisher": "GitHub",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "Copilot 可从个人 dotfiles 仓库的 .copilot 目录读取技能、Agent 和指令，使定制内容跨云端入口保持一致。功能已面向 GitHub.com 与 GitHub Enterprise Cloud 推出，GitHub Enterprise Server 支持计划在3.25版本提供。"
+    },
+    {
+      "id": "github-mcp-code-quality-20261217",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "GitHub MCP Server 增加代码质量问题列表工具",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "publisher": "GitHub",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "新的工具可列出仓库中开放或已忽略的 Code Quality 问题，支持排序与分页，并可结合已有详情工具完成诊断和修复。使用方需要启用 code_quality 工具集、在仓库开启代码质量功能并具备相应权限；当前适用于 Team 和 Enterprise Cloud。"
+    },
+    {
+      "id": "copilot-xcode-ga-20261216",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "GitHub Copilot 在 Xcode 27.3 内置助手中正式可用",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "publisher": "GitHub",
+      "publishedAt": "2026-12-16",
+      "checkedAt": "2026-12-18",
+      "facts": "Copilot 在 Xcode 27.3 内置编码助手中进入正式可用阶段，可在项目中探索代码、修改多个文件并执行 Agent 编码任务。所有 Copilot 订阅方案均可使用，现有独立 Xcode 扩展继续提供。"
+    },
+    {
+      "id": "claude-plugin-account-20261216",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "Claude 账户可用于插件注册和登录，开发者入口进入测试",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "publisher": "Anthropic",
+      "publishedAt": "2026-12-16",
+      "checkedAt": "2026-12-18",
+      "facts": "开发者可以从插件的 MCP 服务器或自身应用登录页提供“使用 Claude 登录”，帮助用户创建或关联服务账户，首批支持方包括 Airtable、Supabase、Vercel 和 Zapier。测试版面向 Free、Pro、Max、Ultra 和 Team 用户；这一功能只处理账户注册与登录，不附带 Claude 订阅额度。"
+    },
+    {
+      "id": "claude-frontier-safeguards-zdr-20261217",
+      "channel": "ai",
+      "category": "Agent与开发工具",
+      "title": "Enterprise Frontier Safeguards 将零数据保留扩展至符合条件的产品客户",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "publisher": "Anthropic",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "Anthropic 推出 Enterprise Frontier Safeguards 公开测试，使符合条件的开发者可以为自己产品中的客户提供前沿模型零数据保留安排。配套自动安全监测可运行于服务提供方或客户控制的基础设施，用于识别跨请求风险，同时不要求 Anthropic 保留这些客户数据。"
+    },
+    {
+      "id": "claude-outlook-ga-20261216",
+      "channel": "ai",
+      "category": "模型与产品",
+      "title": "Claude for Outlook 正式推出，Microsoft 365 集成继续扩展",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "publisher": "Anthropic",
+      "publishedAt": "2026-12-16",
+      "checkedAt": "2026-12-18",
+      "facts": "Claude for Outlook 面向全部付费方案正式提供，与 Excel、PowerPoint 和 Word 集成共同覆盖 Microsoft 365 工作流。更新包括依据用户反馈调整邮件风格、管理周期性会议，以及在 Word 中通过集中列表或侧栏审阅和接受、拒绝修订。"
+    },
+    {
+      "id": "unitree-unifolm-dataset-v3-20261217",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "宇树开放 UniFoLM-WBT-SMPL V3.0，提供300余小时 G1 全身操作数据",
+      "url": "https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30",
+      "publisher": "Unitree Robotics / Huanjie Ruan",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "宇树发布的真实 G1 全身操作数据包含25,760段轨迹、213项任务和8类场景，总时长超过300小时，覆盖200余种物体。数据同步记录头部双目与腕部共四路相机、全身29关节及手部状态，并提供逐帧操作者24关节 SMPL 参考，以 LeRobot v3 格式按任务组织。"
+    },
+    {
+      "id": "perplexity-hydra-1-flash-20261216",
+      "channel": "ai",
+      "category": "开源项目",
+      "title": "Perplexity 开放 Hydra 1 Flash，训练共享策略的并行研究 Agent",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "publisher": "Perplexity AI",
+      "publishedAt": null,
+      "checkedAt": "2026-12-18",
+      "facts": "Hydra 1 Flash 基于 GLM-5.3-Flash 的3,210亿参数混合专家模型，以强化学习训练共享策略的多个 Agent，在 JavaScript 沙箱中使用搜索、代码和消息板协作。团队以 MIT 许可发布模型权重，并公开 Rust 执行框架。",
+      "eventAt": "2026-12-16"
+    },
+    {
+      "id": "claude-conjectures-20261217",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "Anthropic 开放 Claude Conjectures 生物学假说目录，拟资助实验验证",
+      "url": "https://www.anthropic.com/conjectures",
+      "publisher": "Anthropic",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "Anthropic 用 Agent 团队分析公开科学数据，从数万条生物学候选线索中整理出数百项假说并开放目录，宣布提供最高1亿美元资助科学家开展后续研究。公司同时报告四个早期实验验证案例；目录中的其余候选仍是待检验假说，不能据此视为已确认发现。"
+    },
+    {
+      "id": "anthropic-team-scaling-20261215",
+      "channel": "ai",
+      "category": "论文与研究",
+      "title": "Anthropic 公布 Agent 团队扩展研究，比较团队规模与完成时间",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "publisher": "Anthropic Institute",
+      "publishedAt": "2026-12-15",
+      "checkedAt": "2026-12-18",
+      "facts": "Anthropic 公开报告称，2026年10月其主要 Agent 平台同时运行约4.3万个 Agent，约四分之三在至少10个成员的团队中工作。受控的 AI 研发、工程、数学与科学任务实验显示，较大团队通常能更快达到指定成绩，而较小团队给予足够时间也能追平；在一项抗体设计模拟任务中，100个 Agent 团队约以10个 Agent 团队一半的时间达到相同预测设计质量。"
+    },
+    {
+      "id": "google-research-activation-fund-20261217",
+      "channel": "ai",
+      "category": "公司与人物",
+      "title": "Google.org 设立 Research Activation Fund，支持 AI 科学假说进入实验",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "publisher": "Google.org / Leslie Yeh",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "Google.org 公布 Research Activation Fund，向九家机构提供资金、算力和 AI 支持，把 AI 生成的科学假说推进到实验验证。首批合作方包括帝国理工学院、麻省理工学院和国际马铃薯中心，研究方向涵盖癌症、罕见病及作物科学。"
+    },
+    {
+      "id": "micron-marcy-hbm-20261217",
+      "channel": "ai",
+      "category": "算力与基础设施",
+      "title": "美光计划在纽约州 Marcy 投资250亿美元建设 HBM 先进封装基地",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+      "publisher": "Micron",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "美光宣布计划在纽约州 Marcy 投资250亿美元，建设其首个美国高带宽存储器先进封装基地，商业生产目标为2031年。公司另与 Wolfspeed 达成总值约6亿美元的协议，其中包括2亿美元股权投资，并计划利用租用的现有洁净室于2028年开展试产和研发。"
+    },
+    {
+      "id": "openai-post-election-report-20261217",
+      "channel": "ai",
+      "category": "政策与监管",
+      "title": "OpenAI 发布选后报告，披露选举信息服务与账户处置规模",
+      "url": "https://openai.com/index/global-post-election-report/",
+      "publisher": "OpenAI",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "OpenAI 表示，选举期间通过与 Democracy Works 的合作回答了超过2,000万次投票程序及登记问题，围绕选举还处理约1,500万次与美联社实时结果有关的问题。公司称在全球封禁约1万个涉及相关滥用的账户，多数位于美国之外；这些处置数量不等同于成功影响选举的案例数量。"
+    },
+    {
+      "id": "four-states-ai-complaint-20261216",
+      "channel": "ai",
+      "category": "政策与监管",
+      "title": "美国四州对多家 AI 企业提起诉讼，请求独立监督与风险限制",
+      "url": "https://riag.ri.gov/media/9586/download",
+      "publisher": "罗得岛、肯塔基、新墨西哥、新罕布什尔州 / 联邦法院起诉状",
+      "publishedAt": "2026-12-16",
+      "checkedAt": "2026-12-18",
+      "facts": "12月16日提交的起诉状列明上述四州为原告，针对 OpenAI、Anthropic、Google、Meta、SpaceX 及数家中国 AI 企业提出诉讼。文件请求法院要求独立监督、事件报告和高风险模型限制等措施；这些属于原告的诉讼请求，并非已经生效的法院禁令。"
+    },
+    {
+      "id": "micron-fq1-2027-20261217",
+      "channel": "quant",
+      "category": "公司与人物",
+      "title": "美光2027财年首季收入636.13亿美元，公布次季指引",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "publisher": "Micron",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "截至12月3日的2027财年第一季度，美光收入为636.13亿美元，上季为542.29亿美元、上年同期为136.43亿美元，GAAP 净利润为472.11亿美元。公司对下一财季的收入指引为680亿美元、上下浮动15亿美元，GAAP 毛利率指引约87%。"
+    },
+    {
+      "id": "accenture-fq1-2027-20261217",
+      "channel": "quant",
+      "category": "公司与人物",
+      "title": "埃森哲首财季收入194.4亿美元，维持全年本币增长指引",
+      "url": "https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf",
+      "publisher": "Accenture",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "截至11月30日的2027财年第一季度，埃森哲收入194.4亿美元，按美元和当地货币分别增长4%与5%；新签订单214.5亿美元，分别增长2%与4%。公司维持全年按当地货币计算收入增长3%至6%的展望，将全年 GAAP 每股收益指引调整至14.11至14.53美元，并说明这一调整反映汇率变化。"
+    },
+    {
+      "id": "ecb-rates-december-20261217",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "欧洲央行加息25个基点，存款机制利率将升至2.75%",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "publisher": "欧洲中央银行",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "欧洲央行决定将三项关键利率上调25个基点，自12月23日起存款机制、主要再融资和边际贷款利率分别为2.75%、2.90%和3.15%。工作人员预测2026年与2027年总体通胀均为3.1%，2028年为2.3%、2029年为2.0%；央行强调依据逐次会议的数据作决定，不预先承诺利率路径。"
+    },
+    {
+      "id": "boe-rates-december-20261217",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "英国央行以5比4维持利率4%，四名委员支持继续加息",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "publisher": "英格兰银行",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "英国央行在12月16日结束的会议上以5票对4票将银行利率维持于4%，另外四名委员主张加息25个基点至4.25%。委员会表示，如经济按预期发展，2月可能需要进一步收紧政策，但届时决定仍取决于新增数据。"
+    },
+    {
+      "id": "us-initial-claims-20261217",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "美国截至12月12日一周初请失业金人数降至18.1万",
+      "url": "https://www.dol.gov/ui/data.pdf",
+      "publisher": "美国劳工部",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "截至12月12日一周，经季节调整的首次申请失业保险人数为18.1万，比上修后的前周19.5万减少1.4万，四周均值为18.7万。截至12月5日一周的续请人数为168.3万，比修订后的前周增加3万；初请与续请的统计周相差一周。"
+    },
+    {
+      "id": "us-housing-november-20261217",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "美国11月住宅开工年化119.1万套，建筑许可环比下降8.2%",
+      "url": "https://www.census.gov/construction/nrc/pdf/newresconst_202611.pdf",
+      "publisher": "美国人口普查局 / 住房与城市发展部",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "美国11月住宅开工经季节调整后的年化水平为119.1万套，较修订后的10月128.2万套下降7.1%，其90%置信区间为该变动值上下12.6个百分点，因此下降未达到统计显著。同期建筑许可年化119.1万套，较10月129.7万套下降8.2%。"
+    },
+    {
+      "id": "anthropic-economic-index-december-20261215",
+      "channel": "quant",
+      "category": "宏观与市场",
+      "title": "Anthropic 经济指数转向月度发布，研究 AI 暴露度与生产率变化",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "publisher": "Anthropic / Russell Legate-Yang、Eva Lyubich 等",
+      "publishedAt": "2026-12-15",
+      "checkedAt": "2026-12-18",
+      "facts": "Anthropic 的行业比较发现，美国 AI 暴露度最高四分之一行业自2025年以来的年劳动生产率增速，相对其他行业多加快约6个百分点；报告同时说明其他经济因素可能参与其中，尚未观察到失业率和工资按 AI 暴露度出现明显分化。配套经济指数改为每月发布，本次数据截至2026年10月；由于采样、分类和过滤方法重建，团队要求将新序列作为新的比较基线。"
+    },
+    {
+      "id": "csrc-kpmg-warning-20261217",
+      "channel": "quant",
+      "category": "政策与监管",
+      "title": "北京证监局对毕马威华振及四名注册会计师出具警示函",
+      "url": "https://www.csrc.gov.cn/beijing/c105547/c7678258/content.shtml",
+      "publisher": "中国证监会北京监管局",
+      "publishedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
+      "facts": "北京证监局针对昭衍新药、易点天下2025年年报审计，对毕马威华振及四名注册会计师采取出具警示函的行政监管措施。决定指出重要性水平、收入及第三方回款核查、生物资产监盘、会计估计和工作底稿等方面的问题，要求整改并在30日内提交书面报告。"
+    },
+    {
+      "id": "volatility-surface-five-parameters-20261215",
+      "channel": "quant",
+      "category": "量化研究",
+      "title": "新论文用五参数随机场描述跨执行价与期限的波动率风险",
+      "url": "https://arxiv.org/abs/2612.25552",
+      "publisher": "Victor Le Coz、Pavel Ioselevich、Jean-Philippe Bouchaud / arXiv",
+      "publishedAt": "2026-12-15",
+      "checkedAt": "2026-12-18",
+      "facts": "研究以五参数高斯场描述隐含波动率曲面变化，把执行价和期限之间的相关结构纳入统一模型。作者用2012至2026年的14个标的、每个曲面153个节点进行校准，报告相关矩阵平均拟合误差约1.5%；这一数字来自历史校准，并非样本外收益或风险预测成绩。"
+    },
+    {
+      "id": "variance-budget-hedging-20261216",
+      "channel": "quant",
+      "category": "量化研究",
+      "title": "方差预算对冲论文分析随机停止交易与固定到期工具的组合",
+      "url": "https://arxiv.org/abs/2612.26659",
+      "publisher": "Wenqing Zhang / arXiv",
+      "publishedAt": "2026-12-16",
+      "checkedAt": "2026-12-18",
+      "facts": "论文研究达到方差预算时停止股票交易、同时持有固定到期方差期权的对冲问题，以停止时间与终端股票价格的联合分布构造有限期限递推。作者在报价向量位于可达集合内部等条件下证明校准期望的收敛，并报告其采样的方差期权组合在精细网格上未降低超对冲价格。"
+    }
+  ]
+}
