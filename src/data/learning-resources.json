@@ -1943,5 +1943,96 @@
     "track": "frontier",
     "why": "论文用少量结构参数刻画波动率曲面相关矩阵，为比较经验因子模型与连续随机场提供实例。",
     "readFocus": "读五参数结构、测量噪声分解和标的筛选，再核对14个标的、153个节点、三年窗口与全样本的独立拟合；区分样本内相关矩阵重建、时间稳定性和真正的样本外风险预测。"
+  },
+  {
+    "id": "deepseek-3fs-paper-repository-2026",
+    "title": "3FS 技术报告的公开仓库版本与 KV 缓存测量",
+    "url": "https://github.com/deepseek-ai/3FS/blob/aa790ac36e2bb74ef06f2fba50da1ceaff3062f2/docs/3fs_paper.pdf",
+    "publisher": "DeepSeek",
+    "kind": "paper",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-20",
+    "conceptIds": [
+      "B3",
+      "M3",
+      "I1"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "DeepSeek 用线上数据展示共享存储如何影响推理时的缓存复用，可以把命中率、读取带宽和请求延迟放在一起看。",
+    "readFocus": "先看第六节对缓存分块的处理，再对照第11页图7的一天读写流量与图8的一周命中率。区分单请求延迟和集群吞吐，比较聊天和 API 流量的缓存保留时长下界。"
+  },
+  {
+    "id": "ascend-async-eplb-2026",
+    "title": "vLLM Ascend 的异步专家并行负载均衡",
+    "url": "https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb",
+    "publisher": "Fuwei Tian / vLLM",
+    "kind": "blog",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-20",
+    "conceptIds": [
+      "I1",
+      "I2",
+      "R1"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "这篇工程复盘把路由负载、跨设备迁移和在线推理放在同一个调度问题中。",
+    "readFocus": "从两个专家同时繁忙的例子出发，比较只看平均负载与纳入协方差的放置策略。再追踪 HIXL 接收缓冲区、逐层提交和拒绝劣化布局的条件。"
+  },
+  {
+    "id": "qwen4-pi-harness-adapters-2026",
+    "title": "Qwen4 编程适配器如何跨推理强度训练",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "publisher": "Hugging Face / Younes B 等",
+    "kind": "blog",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-20",
+    "conceptIds": [
+      "L2",
+      "G2",
+      "E3"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "同一任务下的解题率和消耗可以朝不同方向变化，文中给出了多档推理强度下的对照实验。",
+    "readFocus": "读单档训练的迁移结果和多档训练的奖励调整。核对图1统计 token 数时对共同解出任务的筛选，比较按成功尝试计算的消耗和每题三次尝试的平均解题率。"
+  },
+  {
+    "id": "openai-human-oversight-research-2026",
+    "title": "Staying in the loop：研究人员能否辨认 Agent 做出的决定",
+    "url": "https://openai.com/index/human-oversight-of-ai-research/",
+    "publisher": "OpenAI",
+    "kind": "blog",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-20",
+    "conceptIds": [
+      "A1",
+      "E1",
+      "E3"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "研究将任务记录、对决策重要性的主观评分和事后理解测验分开，展示不同测量方式各自能回答的问题。",
+    "readFocus": "对照五档研究决策分类和三选一理解测验，找出从540道题到266次有效作答的筛选过程。再看研究者提出的回忆偏差，区分事后异议率和执行时的知情程度。"
+  },
+  {
+    "id": "masked-news-bond-backtests-2026",
+    "title": "Undated but Datable：屏蔽日期后的国债新闻回测",
+    "url": "https://arxiv.org/abs/2612.28838",
+    "publisher": "Yuki Oda、Kiyoshi Izumi / arXiv",
+    "kind": "preprint",
+    "publishedAt": "2026-12-17",
+    "checkedAt": "2026-12-20",
+    "conceptIds": [
+      "Q1",
+      "Q2",
+      "Q4",
+      "Q5"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "论文把模型推断新闻年份的能力与收益率方向预测分开测量，提供了排查历史信息泄漏的对照方法。",
+    "readFocus": "对照原始遮蔽和更强遮蔽条件，检查独立提问、按年份判断分组、平衡准确率和美国留出样本。观察分组差异是否足以区分记忆、宏观线索和预测信号。"
   }
 ]
