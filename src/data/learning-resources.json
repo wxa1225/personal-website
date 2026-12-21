@@ -2034,5 +2034,94 @@
     "track": "frontier",
     "why": "论文把模型推断新闻年份的能力与收益率方向预测分开测量，提供了排查历史信息泄漏的对照方法。",
     "readFocus": "对照原始遮蔽和更强遮蔽条件，检查独立提问、按年份判断分组、平衡准确率和美国留出样本。观察分组差异是否足以区分记忆、宏观线索和预测信号。"
+  },
+  {
+    "id": "memory-revocation-2026",
+    "title": "来源撤销后，Agent 记忆中的哪些事实应当保留",
+    "url": "https://arxiv.org/abs/2612.28144",
+    "publisher": "Takumi Otsuka 等 / arXiv",
+    "kind": "preprint",
+    "publishedAt": "2026-12-17",
+    "checkedAt": "2026-12-21",
+    "conceptIds": [
+      "C3",
+      "P2",
+      "E1"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "把一条记忆的写入者与支持其中各项事实的来源分开，能更准确地描述多份资料合并后的删除问题。",
+    "readFocus": "从双来源案例开始，逐项标出撤销后应删、应留的事实。再对照第4节中 Graphiti 的共享摘要和 Mem0 的来源集合实验，检查一条记录包含多个事实时，按整条记录删除会漏掉什么。"
+  },
+  {
+    "id": "controlled-single-vs-multi-2026",
+    "title": "多 Agent 的收益来自工作流还是独立上下文",
+    "url": "https://arxiv.org/abs/2612.28759",
+    "publisher": "Max Ruiz Luyten 等 / arXiv",
+    "kind": "preprint",
+    "publishedAt": "2026-12-17",
+    "checkedAt": "2026-12-21",
+    "conceptIds": [
+      "A3",
+      "E3",
+      "G2"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "论文分别控制工作流、优化机会和推理开销，提供了比较单 Agent 与多 Agent 的实验设计。",
+    "readFocus": "先看表2中自动搜索和人工设计的差别，再找 AutomationBench 的验证集过拟合案例。对照 BrowseComp-Plus 的计算量匹配实验，检查切换上下文前后的成本与准确率。"
+  },
+  {
+    "id": "tiktok-onetrans-serving-2026",
+    "title": "TikTok 如何调度带有用户历史的实时召回请求",
+    "url": "https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving",
+    "publisher": "TikTok 全球电商与 vLLM-GR 团队",
+    "kind": "blog",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-21",
+    "conceptIds": [
+      "I1",
+      "M3",
+      "R1"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "线上召回需要同时考虑前缀命中、热点副本和请求超时，文中给出了三者相互影响的例子。",
+    "readFocus": "按第3节追踪一个回访用户的请求，标出合批触发点、排队时限与副本分流预算。再看跨 GPU 复用和逐层恢复，区分降低首个请求耗时与提高缓存命中率的不同做法。"
+  },
+  {
+    "id": "finheadline-decision-2026",
+    "title": "合成财经标题的事件分类与概率校准",
+    "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+    "publisher": "NVIDIA / Lavinia Ghita、Dhruv Desai",
+    "kind": "blog",
+    "publishedAt": "2026-12-17",
+    "checkedAt": "2026-12-21",
+    "conceptIds": [
+      "Q1",
+      "Q5",
+      "E2"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "同一组类别可以同时考察命中率、不同类别的识别差异和置信度，便于拆解金融文本信号的第一步。",
+    "readFocus": "核对合成数据的生成和去重方式，再读表2中的准确率、宏平均 F1 与校准误差。比较两种微调方法的排序如何随指标变化，并列出迁移到真实新闻时仍需构造的时间切分与评估样本。"
+  },
+  {
+    "id": "oligopolistic-kyle-2026",
+    "title": "寡头做市模型中的暂时价格冲击与信息条件",
+    "url": "https://arxiv.org/abs/2612.25661",
+    "publisher": "Seongjin Kim、Jin Hyuk Choi、Byung Hwa Lim / arXiv",
+    "kind": "preprint",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-21",
+    "conceptIds": [
+      "Q2",
+      "Q4"
+    ],
+    "level": "拓展",
+    "track": "frontier",
+    "why": "理论模型把可观察的订单信息、策略限制和价格变化联系起来，便于理解市场冲击的不同来源。",
+    "readFocus": "把知情交易者能否观察噪声订单作为起点，追踪两种离散均衡分别如何收敛。再区分价格的永久和暂时冲击，找到哪些结论依赖做市商之间的竞争程度。"
   }
 ]
